@@ -80,7 +80,7 @@ main>.sec:first-child{margin-top:clamp(3.5rem,6.6vw,8rem)}
 .s{padding:0 var(--edge) 0 0;max-width:44rem;text-wrap:pretty}
 summary{cursor:pointer;list-style:none;position:relative;padding:.6rem 0}
 summary::-webkit-details-marker{display:none}
-summary:hover{color:var(--accent)}
+@media (hover:hover){summary:hover{color:var(--accent)}footer a:hover{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:.25em}}
 summary::before,summary::after{content:"";position:absolute;right:0;top:1.35rem;width:.8rem;height:1px;background:var(--accent)}
 summary::after{transform:rotate(90deg)}
 details[open]>summary::after{display:none}
@@ -116,9 +116,10 @@ html:root{--axis:7.5rem;--gap:1.1rem}
 @media (min-aspect-ratio:7/5) and (max-width:959px){.hero .now small{display:none}}
 @media (pointer:coarse){.hero nav{gap:.3rem;margin:-.55rem -.45rem 0 0}.hero nav a{padding:.8rem .5rem;min-width:44px;text-align:center}.years a,.bio a{padding:.2rem 0}}
 @media (max-aspect-ratio:1/1){.abc{top:.6rem;bottom:auto!important;left:.6rem!important;right:auto!important}.abc a{padding:.5rem .45rem}}
-footer{padding:1.4rem var(--edge) 1.8rem;border-top:1px solid #2b221b26;font-size:.875rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1.6rem}
-footer>span{white-space:nowrap}footer a{padding:.35rem 0}
-@media (max-width:599px){footer>span{flex-basis:100%}}
+footer{margin:0 var(--edge);padding:1.35rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px solid #3a322c26;font-size:.875rem;line-height:1.5;display:grid;grid-template-columns:calc(var(--axis) - var(--pic) - var(--edge)) minmax(0,1fr) auto;align-items:baseline}
+footer b{font-weight:600}footer div{display:flex;gap:1.6rem}footer a{text-decoration:none;padding:.35rem 0;margin:-.35rem 0}
+@media (max-width:799px),(max-aspect-ratio:1/1){footer{grid-template-columns:minmax(0,1fr) auto;row-gap:.15rem}footer b{grid-column:1/-1}}
+@media (pointer:coarse){footer a{padding:.75rem 0;margin:-.75rem 0}}
 .legal header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem 2rem;padding:1.4rem var(--edge)}.legal header>a{font-weight:600;text-decoration:none}
 .legal nav{display:flex;gap:1.1rem;font-size:.875rem}.legal nav a{text-decoration:none}.legal nav a[aria-current]{text-decoration:underline}
 .legal main{max-width:44rem;padding:clamp(2rem,5vw,5rem) var(--edge) 4rem}.legal h1{font-size:clamp(2rem,4vw,3.4rem);margin:0 0 1.6rem}.legal h2{font-weight:600;margin:1.6rem 0 .3rem}.legal p{margin-bottom:.8rem;text-wrap:pretty}
@@ -550,7 +551,7 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
 <section class="group sec" id="faq" aria-labelledby="ask">
 <h2 id="ask">FAQs</h2>
 <div class="list">
-<details><summary><h3>What is the full name of Helmut Hoffer von Ankershoffen?</h3></summary><p>My full name is Helmut (Oertel) Hoffer von Ankershoffen; Oertel is my birth name. I was born Helmut Oertel in Weinheim, Germany, in 1973, and took the last name of my beloved wife <a href="https://www.linkedin.com/in/sandra-hoffer-von-ankershoffen/" target="_blank" rel="noopener">Sandra Hoffer von Ankershoffen</a> when we married in 2005. Officially it is Helmut Hoffer von Ankershoffen born Oertel, also written né Oertel or geb. Oertel.</p></details>
+<details><summary><h3>What is the full name of <span class="nb">Helmut Hoffer von Ankershoffen</span>?</h3></summary><p>My full name is Helmut (Oertel) Hoffer von Ankershoffen; Oertel is my birth name. I was born Helmut Oertel in Weinheim, Germany, in 1973, and took the last name of my beloved wife <a href="https://www.linkedin.com/in/sandra-hoffer-von-ankershoffen/" target="_blank" rel="noopener">Sandra Hoffer von Ankershoffen</a> when we married in 2005. Officially it is Helmut Hoffer von Ankershoffen born Oertel, also written né Oertel or geb. Oertel.</p></details>
 <details><summary><h3>How can I reach you?</h3></summary><p>Write to me on <a href="https://www.linkedin.com/in/helmut-hoffer-von-ankershoffen/" target="_blank" rel="me noopener">LinkedIn</a>.</p></details>
 <details><summary><h3>What are you working on now?</h3></summary><p>By day I am a manager at <a href="https://www.snowflake.com/en/company/overview/about-snowflake/" target="_blank" rel="noopener">Snowflake</a> in Berlin. By night I work with AI-based Heinzelmännchen: on <a href="https://hard-felt.com/" target="_blank" rel="noopener">Hard Felt</a>, a blog that AIs research, write, judge and publish, and on <a href="https://latent-heinzels.com/" target="_blank" rel="noopener">Latent Heinzels</a>, a band with an album, <a href="https://latent-heinzels.com/#music" target="_blank" rel="noopener">Dreaming of Electric Snow</a>.</p></details>
 <details><summary><h3>Who are the Heinzelmännchen?</h3></summary><p>Small people of felt with AI inside. They are named after the helpers of the old Cologne tale, who did everybody’s work at night, unseen.</p></details>
@@ -574,6 +575,6 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
 </div>
 </section>
 </main>
-<footer><span>© 2023–<span class="yr">2026</span> Helmut Hoffer von Ankershoffen</span> <a href="/imprint/">Imprint</a> <a href="/privacy/">Privacy</a></footer><script>document.querySelectorAll(".yr").forEach(e=>{e.textContent=Math.max(2026,new Date().getFullYear())})</script>
+<footer><b>Helmut Hoffer von Ankershoffen</b><span>© 2023–<span class="yr">2026</span></span><div><a href="/imprint/">Imprint</a><a href="/privacy/">Privacy</a></div></footer><script>document.querySelectorAll(".yr").forEach(e=>{e.textContent=Math.max(2026,new Date().getFullYear())})</script>
 </body>
 </html>

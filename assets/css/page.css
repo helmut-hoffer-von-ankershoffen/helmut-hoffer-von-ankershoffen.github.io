@@ -71,7 +71,7 @@ main>.sec:first-child{margin-top:clamp(3.5rem,6.6vw,8rem)}
 .s{padding:0 var(--edge) 0 0;max-width:44rem;text-wrap:pretty}
 summary{cursor:pointer;list-style:none;position:relative;padding:.6rem 0}
 summary::-webkit-details-marker{display:none}
-summary:hover{color:var(--accent)}
+@media (hover:hover){summary:hover{color:var(--accent)}footer a:hover{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:.25em}}
 summary::before,summary::after{content:"";position:absolute;right:0;top:1.35rem;width:.8rem;height:1px;background:var(--accent)}
 summary::after{transform:rotate(90deg)}
 details[open]>summary::after{display:none}
@@ -106,9 +106,11 @@ html:root{--axis:7.5rem;--gap:1.1rem}
 @media (min-aspect-ratio:7/5) and (max-width:959px){.hero .now small{display:none}}
 @media (pointer:coarse){.hero nav{gap:.3rem;margin:-.55rem -.45rem 0 0}.hero nav a{padding:.8rem .5rem;min-width:44px;text-align:center}.years a,.bio a{padding:.2rem 0}}
 
-footer{padding:1.4rem var(--edge) 1.8rem;border-top:1px solid #2b221b26;font-size:.875rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1.6rem}
-footer>span{white-space:nowrap}footer a{padding:.35rem 0}
-@media (max-width:599px){footer>span{flex-basis:100%}}
+/* the foot stands on the lines of the page: the name under the headings, the year under the text, the links at the right edge */
+footer{margin:0 var(--edge);padding:1.35rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px solid #3a322c26;font-size:.875rem;line-height:1.5;display:grid;grid-template-columns:calc(var(--axis) - var(--pic) - var(--edge)) minmax(0,1fr) auto;align-items:baseline}
+footer b{font-weight:600}footer div{display:flex;gap:1.6rem}footer a{text-decoration:none;padding:.35rem 0;margin:-.35rem 0}
+@media (max-width:799px),(max-aspect-ratio:1/1){footer{grid-template-columns:minmax(0,1fr) auto;row-gap:.15rem}footer b{grid-column:1/-1}}
+@media (pointer:coarse){footer a{padding:.75rem 0;margin:-.75rem 0}}
 .legal header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem 2rem;padding:1.4rem var(--edge)}.legal header>a{font-weight:600;text-decoration:none}
 .legal nav{display:flex;gap:1.1rem;font-size:.875rem}.legal nav a{text-decoration:none}.legal nav a[aria-current]{text-decoration:underline}
 .legal main{max-width:44rem;padding:clamp(2rem,5vw,5rem) var(--edge) 4rem}.legal h1{font-size:clamp(2rem,4vw,3.4rem);margin:0 0 1.6rem}.legal h2{font-weight:600;margin:1.6rem 0 .3rem}.legal p{margin-bottom:.8rem;text-wrap:pretty}
