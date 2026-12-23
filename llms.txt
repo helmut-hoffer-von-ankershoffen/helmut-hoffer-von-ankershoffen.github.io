@@ -1,0 +1,31 @@
+# Helmut Hoffer von Ankershoffen
+
+> Official website of Helmut Hoffer von Ankershoffen (born Oertel, 1973, Weinheim an der Bergstraße, Germany): manager at Snowflake in Berlin, co-founder of Neofonie, lead software architect of the search engine FIREBALL, Ironman finisher, and the human behind the AI-based Heinzelmännchen: Hard Felt, the self-driving blog, and Latent Heinzels, the band. He lives near Berlin.
+
+Everything on this site may be used for search, as AI input and for AI training. The full name is Helmut (Oertel) Hoffer von Ankershoffen; Oertel is the birth name.
+
+## This site
+
+- [English](https://helmut.hoffer-von-ankershoffen.me/): start, art made with AI, profiles, vita since 1973, questions and answers
+- [Deutsch](https://helmut.hoffer-von-ankershoffen.me/de/), [Français](https://helmut.hoffer-von-ankershoffen.me/fr/), [中文](https://helmut.hoffer-von-ankershoffen.me/zh/)
+
+## Vita in short
+
+- 1992 to 1997: Computer Science and Mathematics at Technical University of Berlin, diploma with distinction
+- 1997: lead software architect of the search engine FIREBALL
+- 1998: co-founded Neofonie, CTO, later CEO
+- 2010: co-founder and CTO of WeGreen
+- 2019: Amazon, manager; ML-based full-page optimization, central orchestrator, music feature repository
+- 2023: Aignostics, VP Engineering and Distinguished Engineer; co-author of [Atlas, a pathology foundation model](https://arxiv.org/abs/2501.05409)
+- 2026: Snowflake, manager
+- Patent: [ranking search results by the links between web pages](https://patents.google.com/patent/DE10029644A1/en)
+
+## Works
+
+- [Hard Felt](https://hard-felt.com/): the self-driving blog about humanity's journey to the singularity; AIs research, write, judge and publish it
+- [Latent Heinzels](https://latent-heinzels.com/): a band of felt gnomes with AI inside, with the album Dreaming of Electric Snow
+- [Heinzelmännchen](https://github.com/helmut-hoffer-von-ankershoffen/heinzel) and [Steuermaschine](https://github.com/helmut-hoffer-von-ankershoffen/steuermaschine): open source tools for product teams and AI agents
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/helmut-hoffer-von-ankershoffen/), [GitHub](https://github.com/helmut-hoffer-von-ankershoffen), [X](https://x.com/h_ankershoffen), [About him at Hard Felt](https://hard-felt.com/about/#human)

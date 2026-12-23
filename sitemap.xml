@@ -1,15 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-        <loc>https://helmut.hoffer-von-ankershoffen.me/</loc>
-    </url>
-    <url>
-        <loc>https://helmut.hoffer-von-ankershoffen.me/de/</loc>
-    </url>
-    <url>
-        <loc>https://helmut.hoffer-von-ankershoffen.me/assets/images/helmut-hoffer-von-ankershoffen-ne-oertel-social-card.jpg</loc>
-    </url>
-    <url>
-        <loc>https://helmut.hoffer-von-ankershoffen.me/assets/images/helmut-hoffer-von-ankershoffen-ne-oertel-head.jpg</loc>
-    </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://helmut.hoffer-von-ankershoffen.me/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://helmut.hoffer-von-ankershoffen.me/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helmut.hoffer-von-ankershoffen.me/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helmut.hoffer-von-ankershoffen.me/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helmut.hoffer-von-ankershoffen.me/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://helmut.hoffer-von-ankershoffen.me/"/>
+    <image:image><image:loc>https://helmut.hoffer-von-ankershoffen.me/assets/img/helmut-hoffer-von-ankershoffen.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://helmut.hoffer-von-ankershoffen.me/de/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://helmut.hoffer-von-ankershoffen.me/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helmut.hoffer-von-ankershoffen.me/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helmut.hoffer-von-ankershoffen.me/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helmut.hoffer-von-ankershoffen.me/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://helmut.hoffer-von-ankershoffen.me/"/>
+    <image:image><image:loc>https://helmut.hoffer-von-ankershoffen.me/assets/img/helmut-hoffer-von-ankershoffen.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://helmut.hoffer-von-ankershoffen.me/fr/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://helmut.hoffer-von-ankershoffen.me/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helmut.hoffer-von-ankershoffen.me/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helmut.hoffer-von-ankershoffen.me/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helmut.hoffer-von-ankershoffen.me/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://helmut.hoffer-von-ankershoffen.me/"/>
+    <image:image><image:loc>https://helmut.hoffer-von-ankershoffen.me/assets/img/helmut-hoffer-von-ankershoffen.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://helmut.hoffer-von-ankershoffen.me/zh/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://helmut.hoffer-von-ankershoffen.me/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helmut.hoffer-von-ankershoffen.me/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helmut.hoffer-von-ankershoffen.me/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helmut.hoffer-von-ankershoffen.me/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://helmut.hoffer-von-ankershoffen.me/"/>
+    <image:image><image:loc>https://helmut.hoffer-von-ankershoffen.me/assets/img/helmut-hoffer-von-ankershoffen.jpg</image:loc></image:image>
+  </url>
 </urlset>

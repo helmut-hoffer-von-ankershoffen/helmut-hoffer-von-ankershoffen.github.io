@@ -1,115 +1,43 @@
-# AGENTS.md — helmut.hoffer-von-ankershoffen.me
+# AGENTS.md, helmut.hoffer-von-ankershoffen.me
 
-Operator guide for AI agents (and humans) editing this repo. Match Helmut's tone: terse, factual, no decoration.
+Operator guide for whoever edits this repository. Tone: terse, factual, no decoration.
 
 ## What this is
 
-Personal bio site at `https://helmut.hoffer-von-ankershoffen.me`. Single page (one in EN, one in DE), no JS, no build step. Hosted on **GitHub Pages**; pushing to `main` deploys within ~1 min via the `pages-build-deployment` workflow.
-
-The CNAME pin is `helmut.hoffer-von-ankershoffen.me` (apex of a sub-domain). The `www` apex of `helmguild.com` is unrelated — different repo.
-
-## File layout
+The personal page at `https://helmut.hoffer-von-ankershoffen.me`. One static page per language, complete without a script, no build step, GitHub Pages. A push to `main` is live within a minute, so show a preview first. `CNAME` stays as it is.
 
 ```
-/                                  # EN (default)
-  index.html                       # the page
-  CNAME                            # pin to helmut.hoffer-von-ankershoffen.me
-  README.md                        # one-liner only
-  AGENTS.md                        # this file
-  assets/
-    css/
-      me_11.css                    # ACTIVE stylesheet — edit this one
-      me.css, me_2.css … me_10.css # historical variants — do NOT edit
-    images/
-      background.jpg               # 2880×1900 hero bg (B&W, faded into black left)
-      helmut-hoffer-von-ankershoffen-ne-oertel-head.jpg  # 1405×1405 avatar
-      helmut-hoffer-von-ankershoffen-ne-oertel-card.jpg  # social card (legacy)
-      helmut-hoffer-von-ankershoffen-ne-oertel-social-card*.jpg  # OG/Twitter
-      signature.png                # Helmut's signature mark
-      profile_en.png, avatar-half.png  # legacy assets
-  favicon*, apple-touch-icon.png, android-chrome-*.png, mstile-*.png
-  site.webmanifest, browserconfig.xml, robots.txt, sitemap.xml
-  40x.html, 50x.html               # error pages
-
-/de/                               # DE mirror — same single-page structure
-  index.html
+index.html  de/index.html  fr/index.html  zh/index.html   the page, four times
+404.html                                                  leads home, all languages
+assets/css/page.css                                       the stylesheet of imprint, privacy and 404; the four pages carry it inside themselves, for speed
+assets/js/play.js                                         the player, about 3 KB, nothing else
+assets/audio/  assets/video/                              90 seconds of a public album track, its film as a reflection
+assets/fonts/                                             Bricolage Grotesque, cut down; licence in OFL.txt
+assets/img/                                               portrait (cut out and whole), social card, teasers, paper
+sitemap.xml  robots.txt  site.webmanifest  _config.yml    _config.yml keeps this file off the site
 ```
 
-The CSS is named after a legacy WordPress theme (`me_*.css`, body class `page-template-page-fullsingle-me`). Versioned variants exist for historical reasons; only **`me_11.css`** is actually loaded by `index.html` (and `de/index.html` via `../assets/css/me_11.css`). Don't bump the version unless the change is non-trivial — just edit `me_11.css` in place.
+## Rules
 
-## Bilingual rule (load-bearing)
+- **Every edit lands in all four pages**, in natural language, including title, description, og tags and JSON-LD. The Q&A stands twice in each page: in the text and in the JSON-LD.
+- **Facts**: only what the page or a source it links already says. No postal address, phone number or mail.
+- **Role**: "manager at Snowflake", nothing about team or product. In JSON-LD: jobTitle `Manager`, worksFor `Snowflake`.
+- **Name**: the h1 is "Helmut Hoffer von Ankershoffen" in one piece. The birth name stands small behind it: born / geb. / né / 本姓 Oertel. His full name is Helmut (Oertel) Hoffer von Ankershoffen.
+- **One person**: `https://helmut.hoffer-von-ankershoffen.me/#person` is the same entity, word for word, in all four pages. A profile added to or taken from the grid changes `sameAs` too.
+- **hreflang**: every page carries the full set (en, de, fr, zh-Hans, x-default). `lastmod` and `dateModified` change with the content.
+- **Questions** are closed (`details`), nothing of an answer shows before a press.
+- **Ironman**: he is a finisher ("Ironman finisher", "Ironman-Finisher"), never "races" or "tritt an"; the sentence names no race; the Vita names Erkner 2025 and Frankfurt 2026.
+- **Languages** stand in the order EN, 中文, FR, DE, as on hard-felt.com and latent-heinzels.com.
 
-**Every visitor-facing edit must land in both `index.html` and `de/index.html`.** A single-language change is incomplete and wrong.
+## Design: on paper
 
-This includes:
-- Bio paragraph copy
-- `<meta name="description">`, `og:description`, `twitter:description`
-- `og:title`, `twitter:title` (usually identical, but check)
-- Page title text
-- JSON-LD blocks
-- `og:image` / `twitter:image` references (the DE page uses `_de.jpg` social cards, the EN page does not)
+The first screen is his face, cut out on paper, his whole head at every size, his name, one sentence, a small player at the lower right, the languages. Nothing else goes there. Below it four sections: Night shift (the art), Profiles, Vita, FAQs. When music plays, the film of the track runs in the lenses of his glasses, and only there. One typeface, Archivo, without joined letters. The Vita is short, in the manner of a CV, without "I"; the FAQs ask "you" and answer "I". No signature.
 
-Each page declares its alternate explicitly:
+- **Music** plays on a press only and loads on that press. With reduced motion the lenses stay dark.
+- **Icons**: 24 x 24, one colour, Simple Icons (CC0) where the brand has one, the others drawn to match.
 
-```html
-<!-- in /index.html -->
-<link rel="alternate" hreflang="de" href="https://helmut.hoffer-von-ankershoffen.me/de/"/>
-<!-- in /de/index.html -->
-<link rel="alternate" hreflang="en" href="https://helmut.hoffer-von-ankershoffen.me"/>
-```
+Look at 1440, 1100 and 390 px, and at browser zoom 50 %, before a push.
 
-## Bio copy — sync rules
+## Commits
 
-When Helmut rewrites a bio one-liner (in chat, in email, on another surface), it overrides everything older. Sync to **all** copies in both languages immediately, including meta/OG/Twitter blocks. Don't preserve older phrasings "for variety" — they read as drift.
-
-Snowflake role on public surfaces: **"Manager at Snowflake Inc."** (or DE: **"Manager bei Snowflake Inc."**). No discipline qualifier — Helmut dropped "Managing streaming" on 2026-05-29 in favour of the bare title. Team scope and product framing remain confidential and must not appear here.
-
-DE Ironman verb: **"trete beim Ironman an"** (compete in), not "finishe" (false-friend). Same applies to other Anglicism traps — favour idiomatic German.
-
-## Portrait pipeline (load-bearing — read before regenerating images)
-
-The hero `background.jpg` and the avatar `head.jpg` are derived from a single source photo. Two traps caught in May 2026:
-
-1. **Source of truth**: `sites/helmguild.com/helmut-hoffer-von-ankershoffen/assets/portrait.jpg` (800×800 colour, transparent acetate glasses). **Do NOT use** `state/content-source/helmut-snowflake-profile.jpg` — that's the older dark-rim photo and produced a wrong "transparent-glasses" replacement on the first attempt.
-2. **Output dimensions are load-bearing**: keep `head.jpg` at **1405×1405** and `background.jpg` at **2880×1900**. The CSS positions `background.jpg` with `background-size: cover`, but the aspect ratio matters — non-square `background.jpg` won't compose right.
-
-### Pipeline
-
-```
-1. open(<source>.jpg).convert("RGB")
-2. ImageOps.mirror(...)           # head 'comes from the right', gaze toward the text column
-3. ImageOps.grayscale(...)        # true B&W via luminance, then back to RGB for JPEG
-4a. head.jpg  (1405×1405)         # Lanczos-resize to 1405 height, centre-crop with a
-                                  # ~5% upward shift so the eyes sit on the upper third.
-4b. background.jpg (2880×1900)    # Lanczos-resize to 1900×1900 (square portrait at full
-                                  # canvas height); paste onto a black 2880×1900 canvas
-                                  # at paste_x = 1320 (~46% from the left); apply a
-                                  # 520-px cosine-eased horizontal alpha mask so the
-                                  # left edge of the portrait fades smoothly into black.
-5. JPEG quality=88, optimize=True, progressive=True
-```
-
-The `paste_x` and `fade_w` values are tuned so the bio text column (which sits over the left ~45% of the canvas) doesn't collide with the face. If you change the text layout, re-tune these together.
-
-CSS reference: `assets/css/me_11.css` line 210 sets `body.page-template-page-fullsingle-me { background-image: url("../images/background.jpg"); ... }`. The `<img>` at `index.html:71` references `head.jpg`.
-
-### Cache after asset changes
-
-GitHub Pages serves with `cache-control: max-age=600`. After pushing image changes:
-- Verify deploy: `gh run watch <id>` on the `pages-build-deployment` run.
-- Verify the live MD5 matches local: `curl -s "https://helmut.hoffer-von-ankershoffen.me/assets/images/<file>?v=$(date +%s)" | md5`.
-- Tell Helmut to hard-refresh (cmd+shift+R) — visitor browser caches will linger up to 10 min otherwise.
-
-## Commit identity
-
-Per workspace policy, commits to this repo must be authored as Helmut, not the OpenClaw VM identity. Use the `-c` flag per-invocation rather than editing config:
-
-```sh
-git -c user.email=helmuthva@gmail.com -c user.name='Helmut Hoffer von Ankershoffen' commit -m "..."
-```
-
-## What lives elsewhere
-
-- The **bio paragraph copy on `helmguild.com/helmut-hoffer-von-ankershoffen/`** is a separate, longer profile (founder narrative, career glance, etc.) — different repo, different audience, and intentionally not in lockstep with this single-page bio.
-- The **canonical transparent-glasses portrait** is in the `helmguild.com` repo, not here. This repo only stores the derived B&W composites.
-- **AMMP, helmguild thesis, Pepe Arturo** content all lives in `helmguild.com` — never link or quote from there here unless Helmut explicitly asks for crossover.
+Authored as Helmut, with the identity of the earlier commits (`git log`), given per call with `-c`, not written to the config.

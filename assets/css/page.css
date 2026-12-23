@@ -1,0 +1,186 @@
+/* Archivo, SIL Open Font License, see /assets/fonts/OFL.txt */
+@font-face{font-family:Archivo;src:url(/assets/fonts/archivo-text.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Stand-in;src:local("Arial"),local("Liberation Sans");size-adjust:98%;ascent-override:95%;descent-override:27%;line-gap-override:0%}
+:root{--edge:clamp(1.25rem,3.2vw,5rem);--gap:var(--edge);--pic:clamp(8rem,16.6vw,24rem)}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{font-size:max(100%,62.5% + .5vw);-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--ground) url(/assets/img/paper.webp) 0 0/192px}
+body{color:var(--ink);font:400 1rem/1.5 Archivo,Stand-in,system-ui,sans-serif;overflow-x:clip;overflow-wrap:break-word}
+:lang(zh){font-family:Archivo,"PingFang SC","Hiragino Sans GB","Noto Sans SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+img,video{display:block;max-width:100%;height:auto}
+ol,ul{list-style:none}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.skip{position:absolute;left:-99rem}
+.skip:focus{left:1rem;top:1rem;z-index:3;background:var(--ground);padding:.5rem 1rem}
+h2,h3,h4,strong{font-size:inherit;font-weight:inherit;line-height:inherit}
+
+/* First screen: face, name, one sentence; a play sign, the languages in the corner. */
+.hero{position:relative}
+/* the paper of hz: its fibres lie over every plain ground, a warm light falls in from the corner */
+.paper{background-image:url(/assets/img/paper.webp),radial-gradient(ellipse at 0 100%,#98652a19,transparent 54%),radial-gradient(ellipse at 100% 0,#c28b4233,transparent 62%);background-size:192px,auto,auto}
+.frame{overflow:hidden;position:relative}
+.square img{width:100%;height:100%;object-fit:cover}
+h1{font:600 var(--name)/.98 Archivo,Stand-in,sans-serif;letter-spacing:-.024em;font-variant-ligatures:none}
+h1 span{display:block;white-space:nowrap}
+.bio{text-wrap:pretty}
+.hero nav{position:absolute;z-index:2;top:calc(var(--edge)*.6);right:var(--edge);display:flex;gap:1.1rem;font-size:.875rem;line-height:1.5}
+.hero nav a{text-decoration:none;opacity:.85;padding:.35rem 0}
+.hero nav a:hover,.hero nav a[aria-current]{opacity:1}
+.hero nav a[aria-current]{text-decoration:underline;text-decoration-color:currentColor}
+
+.tune{display:flex;align-items:center;gap:.35rem;line-height:1.3;max-width:12rem;text-wrap:balance}.player .tune svg{width:1.25rem;height:1.25rem;flex:none;color:inherit}
+.player{display:flex;align-items:center;gap:.8rem;min-height:2.75rem;font-size:.875rem}
+/* a round disc in the colour of the words, the sign cut in the colour of the ground */
+.player button{appearance:none;border:0;border-radius:50%;background:currentColor;color:inherit;cursor:pointer;width:3rem;height:3rem;min-width:44px;min-height:44px;display:grid;place-items:center;flex:none;transition:transform .2s}
+.player svg{width:52%;height:52%;color:var(--ground)}
+.player button:hover{transform:scale(1.07)}
+@media (prefers-reduced-motion:reduce){.player button{transition:none}.player button:hover{transform:none}}
+.p2,.on .p1{display:none}.on .p2{display:block}
+.now{flex:1;max-width:17rem;line-height:1.4}
+.now a{text-decoration:none}.now .yt{display:block;font-size:.8125rem;text-decoration:underline;margin:.2rem 0 .1rem;padding:.2rem 0;white-space:nowrap}
+.now small{display:block;text-wrap:balance;font-size:.8125rem;opacity:.95}
+input[type=range]{appearance:none;-webkit-appearance:none;display:block;width:100%;height:1.5rem;margin:0;background:linear-gradient(currentColor,currentColor) 0/var(--at,0%) 1px no-repeat,linear-gradient(var(--line),var(--line)) 0/100% 1px no-repeat;background-position:0 50%;color:inherit;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:9px;height:9px;border-radius:50%;background:currentColor;border:0}
+input[type=range]::-moz-range-thumb{width:9px;height:9px;border-radius:50%;background:currentColor;border:0}
+
+/* After it: one line runs down the page. Pictures and years to its left, words to its right. */
+.group{margin-top:clamp(5rem,10vw,15rem)}
+.item{align-items:start;display:grid;grid-template-columns:var(--axis) minmax(0,1fr);text-decoration:none}
+.item+.item,.group:has(>.item)+.group:has(>.item){margin-top:clamp(2rem,4.2vw,6rem)} /* the album, the set and the three others are one list with one distance */
+.group:has(>.item):has(+.group>.item){margin-bottom:0;padding-bottom:0}.group:has(>.item)+.group:has(>.item){padding-top:0}
+.pic{justify-self:end;width:var(--pic)}
+.pic img{width:100%;aspect-ratio:1;object-fit:cover}
+.item>div,.txt{padding:.1rem var(--edge) 0 var(--gap);max-width:38rem}
+.item h2,.item strong{display:block;font-size:1.3rem;line-height:1.3;font-weight:600;margin-bottom:.35rem}
+.item strong,.item h2 a{text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:1px;text-underline-offset:.2em}
+.item p,.txt span{text-wrap:pretty}.item h2,.item strong,summary h3,summary h4{text-wrap:balance}
+a.item:hover strong,.item h2 a:hover{text-decoration-color:currentColor}
+.item .player{margin-top:.8rem}.item .player button{width:2.5rem;height:2.5rem}
+/* four sections, each with its name at the left edge */
+.sec{position:relative}.sec:last-child{padding-bottom:clamp(5rem,9vw,11rem)}
+.sec>h2{position:sticky;top:2.2rem;height:0;z-index:1;padding-left:var(--edge);font-size:clamp(1.6rem,2.75vw,3.4rem);line-height:1.05;letter-spacing:-.02em;font-weight:600;max-width:calc(var(--axis) - var(--pic) - 1rem);pointer-events:none}
+.sec>h2 small{display:block;font-size:1rem;line-height:1.5;letter-spacing:0;font-weight:400;padding-top:.7rem;text-shadow:none}
+main>.sec:first-child{margin-top:clamp(3.5rem,6.6vw,8rem)}
+.sec>.list{margin-left:calc(var(--axis) + var(--gap));margin-right:var(--edge)}#profiles ul{margin-left:calc(var(--axis) - var(--pic));margin-right:var(--edge)}
+.old>details{margin-left:1.1rem}
+.years li{display:grid;grid-template-columns:var(--axis) minmax(0,1fr);align-items:baseline}
+.years li+li{margin-top:.8rem}
+.y{text-align:right;color:var(--accent);font-variant-numeric:lining-nums tabular-nums}
+.s{padding:0 var(--edge) 0 var(--gap);max-width:42rem;text-wrap:pretty}
+summary{cursor:pointer;list-style:none;position:relative;padding:.6rem 0}
+summary::-webkit-details-marker{display:none}
+summary:hover{color:var(--accent)}
+summary::before,summary::after{content:"";position:absolute;right:0;top:1.35rem;width:.8rem;height:1px;background:var(--accent)}
+summary::after{transform:rotate(90deg)}
+details[open]>summary::after{display:none}
+.more>details{margin-left:calc(var(--axis) + var(--gap));margin-right:var(--edge);max-width:36rem}
+.list{padding:0}.list>details:first-child>summary{padding-top:0}.list>details:first-child>summary:before,.list>details:first-child>summary:after{top:.75rem}
+.list p{padding:.2rem 2rem 1.2rem 0;text-wrap:pretty}
+.list summary{padding-right:2rem}
+#profiles ul{display:grid;grid-template-columns:repeat(2,calc((var(--pic) + var(--gap))/2)) repeat(4,minmax(0,1fr));gap:2rem 0;padding:0}
+#profiles a{display:flex;flex-direction:column;gap:.5rem;text-decoration:none;font-size:.875rem;line-height:1.3}
+#profiles svg{width:1.6rem;height:1.6rem;overflow:visible}#profiles a:is([href*=soundcloud],[href*="dev.to"]) svg{transform:scale(1.2);transform-origin:0 50%}
+#profiles a:hover span{text-decoration:underline;text-underline-offset:.2em}
+
+@media (max-width:799px){
+html{font-size:100%}
+html:root{--axis:7.5rem;--gap:1.1rem}
+.hero nav{top:.8rem;gap:.75rem;font-size:.875rem}
+.pic{width:6.25rem}
+.item{align-items:start}
+.item>div,.txt{align-self:start}
+.item h2,.item strong{font-size:1.125rem}
+.item p,.txt>span{font-size:.9375rem;line-height:1.45}
+.sec>h2{position:static;height:auto;padding-bottom:1.1rem;max-width:none}.sec>h2 small{padding-top:.45rem}#profiles ul,.sec>.list{margin-left:var(--edge)}
+.years li{grid-template-columns:auto minmax(0,1fr);padding-left:var(--edge)}
+.s{padding-left:1.1rem}
+.more>details{margin-left:var(--edge);max-width:none}
+#profiles ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1rem}
+#profiles a{flex-direction:row;align-items:center;min-height:2.75rem;font-size:1rem;gap:.8rem}
+.now{max-width:none}
+}
+@media (min-aspect-ratio:7/5) and (max-width:959px){.hero .now small{display:none}}
+@media (pointer:coarse){.hero nav{gap:.3rem;margin:-.55rem -.45rem 0 0}.hero nav a{padding:.8rem .5rem;min-width:44px;text-align:center}.years a,.bio a{padding:.2rem 0}}
+
+footer{padding:1.4rem var(--edge) 1.8rem;border-top:1px solid #2b221b26;font-size:.875rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1.6rem}
+footer a{padding:.35rem 0}
+.legal header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem 2rem;padding:1.4rem var(--edge)}.legal header>a{font-weight:600;text-decoration:none}
+.legal nav{display:flex;gap:1.1rem;font-size:.875rem}.legal nav a{text-decoration:none}.legal nav a[aria-current]{text-decoration:underline}
+.legal main{max-width:44rem;padding:clamp(2rem,5vw,5rem) var(--edge) 4rem}.legal h1{font-size:clamp(2rem,4vw,3.4rem);margin:0 0 1.6rem}.legal h2{font-weight:600;margin:1.6rem 0 .3rem}.legal p{margin-bottom:.8rem;text-wrap:pretty}
+
+.list details{border-bottom:1px solid #3a322c26}.list details:last-child{border-bottom:0}
+
+/* B, the glasses. The picture is one square and follows the height of the window: from the hair to below the beard he is always whole (83 percent of the square).
+   Everything on it is placed in percent of it. The ground is the dark paper of hz, a shade deeper. */
+:root{--ground:#1f1a15;--ink:#f5ead7;--accent:#f0ad90;--line:#ece6e066;--axis:30vw;color-scheme:dark}
+.hero{--h:max(100vh,31rem);--side:calc(var(--h)/.83);--x:min(0px,60vw - var(--side)*.755);--from:65vw;height:var(--h);color:#fff}
+@supports (height:1svh){.hero{--h:max(100svh,31rem)}}
+.frame{height:var(--h);width:62vw}
+.square{position:absolute;width:var(--side);height:var(--side);left:var(--x);top:0;isolation:isolate;will-change:transform}
+/* The film of the track as a reflection: the video is black outside the lenses and the mask holds it there. */
+.film{position:absolute;left:36.0983%;top:29.0323%;width:36.8664%;height:16.2826%;mix-blend-mode:screen;will-change:opacity;opacity:0;transition:opacity .9s;pointer-events:none;-webkit-mask:url(/assets/img/lens-mask.webp) 0 0/100% 100% no-repeat;mask:url(/assets/img/lens-mask.webp) 0 0/100% 100% no-repeat}
+.film.on{opacity:.68}
+.film video{width:100%;height:100%;object-fit:fill}
+.words{position:absolute;left:var(--from);right:var(--edge);top:calc(var(--edge)*.6 + 3.1rem);bottom:calc(var(--edge)*.6)}
+.hero input[type=range]{height:1.15rem}
+h1{--name:min(4.9vw,12vh);margin-left:-.03em}
+.born{font-size:max(.8125rem,1.1vw);margin-top:.5em;opacity:.9}
+.bio{font-size:max(14.5px,min(1.5vw,2.9vh));line-height:1.45;margin:1.1em 0 1.2em}
+/* the music is an extra: small, in the lower right corner, with a note and the name of the track */
+.hero .player{position:absolute;right:0;bottom:0;font-size:max(13px,.95vw);flex-direction:row-reverse;align-items:flex-end;gap:.7rem}
+.hero .player button{width:44px;height:44px}
+.hero .tune{max-width:none;white-space:nowrap;min-height:44px}.hero .now{flex:none;width:15.6em}.hero .yt{font-size:.92em}
+.bio:lang(zh){line-height:1.75}
+/* upright: the face above, the words below; on a phone the play sign still stands on the first screen */
+@media (max-aspect-ratio:1/1){
+.hero{--h:66vh;--side:max(100vw,var(--h)/.83);--x:calc(50vw - var(--side)*.505);height:auto;min-height:100vh}
+@supports (height:1svh){.hero{--h:66svh;min-height:100svh}}
+.frame{width:auto}
+.square{top:min(0px,var(--h) - var(--side)*.79)}
+.words{position:static;padding:1.1rem var(--edge) 4.4rem}.hero .player{right:max(var(--edge),env(safe-area-inset-right));bottom:1rem;font-size:max(.875rem,1.7vw)}.hero .tune{max-width:none}.hero .now{width:min(56vw,18em)}.hero .now small{display:none}
+h1{white-space:nowrap;font-size:min(6.6vw,3rem)}
+h1 span{display:inline}
+.born{margin-top:.3rem;font-size:max(1rem,1.9vw)}
+.bio{font-size:max(1.0625rem,2.7vw);margin:.8rem 0 1rem}
+}
+@media (max-width:599px) and (max-aspect-ratio:1/1){
+.hero{--h:max(38vh,100vh - 20rem)}
+@supports (height:1svh){.hero{--h:max(38svh,100svh - 20rem)}}
+}
+/* a phone held sideways, a low window */
+@media (min-aspect-ratio:1/1) and (max-height:480px){
+.hero{--h:max(100vh,20rem);--from:62vw}
+@supports (height:1svh){.hero{--h:max(100svh,20rem)}}
+.frame{width:59vw}
+.words{top:2.5rem;bottom:.6rem;right:max(var(--edge),env(safe-area-inset-right))}.hero .now>a:first-child{display:none}
+h1{--name:min(4.4vw,10.5vh)}
+.born{font-size:.8125rem;margin-top:.35rem}
+.bio{font-size:max(14px,1.8vw);line-height:1.38;margin:.55rem 0 .8rem}
+}
+
+/* E, the glasses on paper: he alone, without the wall behind him; the page is hz's light paper from top to bottom. */
+:root{--ground:#e9e6dd;--ink:#2b221b;--accent:#853c2d;--line:#853c2d;color-scheme:light;--axis:calc(62vw - var(--gap))}
+.hero{color:var(--ink);--from:62vw}
+@media (min-aspect-ratio:1/1){
+.hero{--x:min(5vw,57.5vw - var(--side)*.755);border-bottom:1px solid #2b221b40}
+.frame{width:auto}
+h1{--name:min(5.3vw,12vh)}
+}
+@media (max-aspect-ratio:1/1){.hero{--side:calc(var(--h)/.83)}.frame{border-bottom:1px solid #2b221b33}}
+@media (min-aspect-ratio:1/1) and (max-height:480px){h1{--name:min(4.4vw,10.5vh)}}
+/* pressed into the paper, as the headings of hz's Paper theme: a dark upper edge, a light lower one */
+h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
+.sec>h2{text-shadow:0 -1px 0 #4f32185c,0 1px 0 #fffaf1}
+.born,.bio{text-shadow:0 1px 0 #fffaf1c0}
+
+/* one sheet: the light falls in at the upper right and is gone before the fold */
+.hero.paper{background-image:url(/assets/img/paper.webp),radial-gradient(ellipse at 100% 0,#c28b4230,transparent 60%);background-size:192px,auto}
+@media (max-aspect-ratio:1/1) and (min-width:600px){.words{padding-top:2.2rem}}
+@media (max-aspect-ratio:1/1) and (min-width:800px){:root{--pic:12rem;--axis:calc(var(--edge) + var(--pic))}.years li{grid-template-columns:calc(var(--edge) + 3.2rem) minmax(0,1fr)}.y{text-align:left;padding-left:var(--edge)}.sec>.list{margin-left:var(--edge)}.sec>h2{position:static;height:auto;max-width:none;padding-bottom:1.6rem}#profiles ul{margin-left:var(--edge);grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media (max-width:599px) and (max-aspect-ratio:1/1){h1{font-size:6.4vw}.bio{line-height:1.6}}
+
+.lost main{padding:clamp(3rem,10vw,10rem) var(--edge)}
+.lost h1{--name:min(9vw,19vh);margin:.1em 0 .4em -.045em}
+.lost p{margin-bottom:.5rem;font-size:1.25rem}

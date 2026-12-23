@@ -1,0 +1,7 @@
+# GitHub Pages publishes every file unless told otherwise. These are for the people and agents who edit the site.
+exclude:
+  - AGENTS.md
+  - README.md
+# folders with a dot are left out unless named
+include:
+  - .well-known
