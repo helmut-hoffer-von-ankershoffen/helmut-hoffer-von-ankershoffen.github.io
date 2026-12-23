@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Helmut Hoffer von Ankershoffen | Offizielle Website</title>
-<meta name="description" content="Helmut Hoffer von Ankershoffen führt menschliche Stars und künstliche Gehirne: am Tag bei Snowflake, in der Nacht bei den Heinzelmännchen. Lebt bei Berlin.">
+<meta name="description" content="Helmut Hoffer von Ankershoffen führt menschliche Stars und künstliche Gehirne: tagsüber bei Snowflake, Ex-Amazon, nachts mit Heinzelmännchen. Nahe Berlin.">
 <meta name="author" content="Helmut Hoffer von Ankershoffen">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://helmut.hoffer-von-ankershoffen.me/de/">
@@ -72,12 +72,12 @@ a.item:hover strong,.item h2 a:hover{text-decoration-color:currentColor}
 .sec>h2{position:sticky;top:2.2rem;height:0;z-index:1;padding-left:var(--edge);font-size:clamp(1.6rem,2.75vw,3.4rem);line-height:1.05;letter-spacing:-.02em;font-weight:600;max-width:calc(var(--axis) - var(--pic) - 1rem);pointer-events:none}
 .sec>h2 small{display:block;font-size:1rem;line-height:1.5;letter-spacing:0;font-weight:400;padding-top:.7rem;text-shadow:none}
 main>.sec:first-child{margin-top:clamp(3.5rem,6.6vw,8rem)}
-.sec>.list{margin-left:calc(var(--axis) + var(--gap));margin-right:var(--edge)}#profiles ul{margin-left:calc(var(--axis) - var(--pic));margin-right:var(--edge)}
+.sec>.list,#profiles ul{margin-left:calc(var(--axis) - var(--pic));margin-right:var(--edge)}
 .old>details{margin-left:1.1rem}
-.years li{display:grid;grid-template-columns:var(--axis) minmax(0,1fr);align-items:baseline}
+.years li{display:grid;grid-template-columns:calc(var(--axis) - var(--pic) + 5rem) minmax(0,1fr);align-items:baseline}
 .years li+li{margin-top:.8rem}
-.y{text-align:right;color:var(--accent);font-variant-numeric:lining-nums tabular-nums}
-.s{padding:0 var(--edge) 0 var(--gap);max-width:42rem;text-wrap:pretty}
+.y{padding-left:calc(var(--axis) - var(--pic));color:var(--accent);font-variant-numeric:lining-nums tabular-nums}
+.s{padding:0 var(--edge) 0 0;max-width:44rem;text-wrap:pretty}
 summary{cursor:pointer;list-style:none;position:relative;padding:.6rem 0}
 summary::-webkit-details-marker{display:none}
 summary:hover{color:var(--accent)}
@@ -86,9 +86,11 @@ summary::after{transform:rotate(90deg)}
 details[open]>summary::after{display:none}
 .more>details{margin-left:calc(var(--axis) + var(--gap));margin-right:var(--edge);max-width:36rem}
 .list{padding:0}.list>details:first-child>summary{padding-top:0}.list>details:first-child>summary:before,.list>details:first-child>summary:after{top:.75rem}
-.list p{padding:.2rem 2rem 1.2rem 0;text-wrap:pretty}
+.list p{max-width:44rem;padding:.2rem 2rem 1.2rem 0;text-wrap:pretty}
 .list summary{padding-right:2rem}
 #profiles ul{display:grid;grid-template-columns:repeat(2,calc((var(--pic) + var(--gap))/2)) repeat(4,minmax(0,1fr));gap:2rem 0;padding:0}
+#profiles span{overflow-wrap:normal}
+@media (max-width:1279px){#profiles ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
 #profiles a{display:flex;flex-direction:column;gap:.5rem;text-decoration:none;font-size:.875rem;line-height:1.3}
 #profiles svg{width:1.6rem;height:1.6rem;overflow:visible}#profiles a:is([href*=soundcloud],[href*="dev.to"]) svg{transform:scale(1.2);transform-origin:0 50%}
 #profiles a:hover span{text-decoration:underline;text-underline-offset:.2em}
@@ -98,14 +100,14 @@ details[open]>summary::after{display:none}
 html{font-size:100%}
 html:root{--axis:7.5rem;--gap:1.1rem}
 .hero nav{top:.8rem;gap:.75rem;font-size:.875rem}
-.pic{width:6.25rem}
+.pic{width:6.25rem;justify-self:start;margin-left:var(--edge)}
 .item{align-items:start}
 .item>div,.txt{align-self:start}
 .item h2,.item strong{font-size:1.125rem}
 .item p,.txt>span{font-size:.9375rem;line-height:1.45}
 .sec>h2{position:static;height:auto;padding-bottom:1.1rem;max-width:none}.sec>h2 small{padding-top:.45rem}#profiles ul,.sec>.list{margin-left:var(--edge)}
 .years li{grid-template-columns:auto minmax(0,1fr);padding-left:var(--edge)}
-.s{padding-left:1.1rem}
+.y{padding-left:0}.s{padding-left:1.1rem}
 .more>details{margin-left:var(--edge);max-width:none}
 #profiles ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1rem}
 #profiles a{flex-direction:row;align-items:center;min-height:2.75rem;font-size:1rem;gap:.8rem}
@@ -176,15 +178,16 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
 .born,.bio{text-shadow:0 1px 0 #fffaf1c0}
 .hero.paper{background-image:url(/assets/img/paper.webp),radial-gradient(ellipse at 100% 0,#c28b4230,transparent 60%);background-size:192px,auto}
 @media (max-aspect-ratio:1/1) and (min-width:600px){.words{padding-top:2.2rem}}
-@media (max-aspect-ratio:1/1) and (min-width:800px){:root{--pic:12rem;--axis:calc(var(--edge) + var(--pic))}.years li{grid-template-columns:calc(var(--edge) + 3.2rem) minmax(0,1fr)}.y{text-align:left;padding-left:var(--edge)}.sec>.list{margin-left:var(--edge)}.sec>h2{position:static;height:auto;max-width:none;padding-bottom:1.6rem}#profiles ul{margin-left:var(--edge);grid-template-columns:repeat(6,minmax(0,1fr))}}
-@media (max-width:599px) and (max-aspect-ratio:1/1){h1{font-size:6.4vw}.bio{line-height:1.6}}</style>
+@media (max-aspect-ratio:1/1) and (min-width:800px){:root{--pic:12rem;--axis:calc(var(--edge) + var(--pic))}.years li{grid-template-columns:calc(var(--edge) + 5rem) minmax(0,1fr)}.y{padding-left:var(--edge)}.sec>.list{margin-left:var(--edge)}.sec>h2{position:static;height:auto;max-width:none;padding-bottom:1.6rem}#profiles ul{margin-left:var(--edge);grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media (max-width:599px) and (max-aspect-ratio:1/1){h1{font-size:6.4vw}.bio{line-height:1.6}}
+.nb{white-space:nowrap}</style>
 <script src="/assets/js/play.js" defer></script>
 <meta property="og:type" content="profile">
 <meta property="profile:first_name" content="Helmut">
 <meta property="profile:last_name" content="Hoffer von Ankershoffen">
 <meta property="og:site_name" content="Helmut Hoffer von Ankershoffen">
 <meta property="og:title" content="Helmut Hoffer von Ankershoffen | Offizielle Website">
-<meta property="og:description" content="Helmut Hoffer von Ankershoffen führt menschliche Stars und künstliche Gehirne: am Tag bei Snowflake, in der Nacht bei den Heinzelmännchen. Lebt bei Berlin.">
+<meta property="og:description" content="Helmut Hoffer von Ankershoffen führt menschliche Stars und künstliche Gehirne: tagsüber bei Snowflake, Ex-Amazon, nachts mit Heinzelmännchen. Nahe Berlin.">
 <meta property="og:url" content="https://helmut.hoffer-von-ankershoffen.me/de/">
 <meta property="og:locale" content="de_DE">
 <meta property="og:locale:alternate" content="en_US">
@@ -228,7 +231,7 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
    "@id": "https://helmut.hoffer-von-ankershoffen.me/de/#page",
    "url": "https://helmut.hoffer-von-ankershoffen.me/de/",
    "name": "Helmut Hoffer von Ankershoffen | Offizielle Website",
-   "description": "Helmut Hoffer von Ankershoffen führt menschliche Stars und künstliche Gehirne: am Tag bei Snowflake, in der Nacht bei den Heinzelmännchen. Lebt bei Berlin.",
+   "description": "Helmut Hoffer von Ankershoffen führt menschliche Stars und künstliche Gehirne: tagsüber bei Snowflake, Ex-Amazon, nachts mit Heinzelmännchen. Nahe Berlin.",
    "inLanguage": "de",
    "dateModified": "2026-12-23T12:00:00+01:00",
    "isPartOf": {
@@ -271,6 +274,11 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
    },
    "alumniOf": [
     {
+     "@type": "Organization",
+     "name": "Amazon",
+     "url": "https://www.amazon.com/"
+    },
+    {
      "@type": "CollegeOrUniversity",
      "name": "Technical University of Berlin",
      "url": "https://www.tu.berlin/"
@@ -285,7 +293,7 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
     "@type": "Place",
     "name": "Weinheim an der Bergstraße, Germany"
    },
-   "description": "Helmut Hoffer von Ankershoffen manages human stars and artificial brains: by day at Snowflake, by night with Heinzelmännchen. Ironman finisher near Berlin.",
+   "description": "Helmut Hoffer von Ankershoffen manages human stars and artificial brains: by day at Snowflake, ex-Amazon, by night with Heinzelmännchen. Lives near Berlin.",
    "knowsAbout": [
     "Software engineering",
     "Engineering management",
@@ -314,19 +322,20 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
     "https://dev.to/helmut_hoffer_von_ankershoffen",
     "https://www.crunchbase.com/person/helmut-hoffer-von-ankershoffen",
     "https://x.com/h_ankershoffen",
+    "https://www.threads.com/@helmut.hoffer.von.ankershoffen",
     "https://medium.com/@helmut_hoffer.von.ankershoffen",
     "https://www.reddit.com/user/helmuthva",
     "https://www.facebook.com/helmut.hoffer.von.ankershoffen",
     "https://www.instagram.com/helmut.hoffer.von.ankershoffen/",
     "https://www.pinterest.com/helmut_hoffer_von_ankershoffen/",
+    "https://www.fotocommunity.de/fotograf/helmut-hoffer-von-ankershoffen/2425514",
     "https://soundcloud.com/h-hoffer-von-ankershoffen",
     "https://www.youtube.com/user/helmhva",
     "https://vimeo.com/ankershoffen",
     "https://www.twitch.tv/helmut_ankershoffen",
-    "https://www.fotocommunity.de/fotograf/helmut-hoffer-von-ankershoffen/2425514",
     "https://stream.hoffer-von-ankershoffen.me/",
-    "https://www.strava.com/athletes/helmut-hoffer-von-ankershoffen",
     "https://www.openstreetmap.org/user/helmut_hoffer_von_ankershoffen",
+    "https://www.strava.com/athletes/helmut-hoffer-von-ankershoffen",
     "https://www.amazon.de/gp/profile/amzn1.account.AEMOOZ3K2XBJWDYONDZ3VEG3DOVA",
     "https://www.helmguild.com/helmut-hoffer-von-ankershoffen/",
     "https://hard-felt.com/about/#human"
@@ -452,7 +461,7 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
 <div class="words" id="me">
 <h1 lang="de"><span>Helmut</span> <span>Hoffer von</span> <span>Ankershoffen</span></h1>
 <p class="born">geb. Oertel</p>
-<p class="bio">Ich führe <a class="stars" href="https://careers.snowflake.com/us/en/blogarticle/snowflake-berlin-a-peek-inside-our-engineering-hub" target="_blank" rel="noopener">menschliche Stars</a> und <a class="cortex" href="https://www.snowflake.com/en/product/features/cortex/" target="_blank" rel="noopener">künstliche Gehirne</a>: am Tag bei <a class="snow" href="https://www.snowflake.com/en/company/overview/about-snowflake/" target="_blank" rel="noopener">Snowflake</a>, in der Nacht bei <a class="heinz" href="https://hard-felt.com/de/about/#human" target="_blank" rel="noopener">den Heinzelmännchen</a>. Ich bin <a class="iron" href="https://www.ironman.com/" target="_blank" rel="noopener">Ironman</a>-Finisher, <a class="photo" href="https://www.instagram.com/helmut.hoffer.von.ankershoffen/" target="_blank" rel="me noopener">fotografiere</a> und lebe mit meiner <a class="love" href="https://www.linkedin.com/in/sandra-hoffer-von-ankershoffen/" target="_blank" rel="noopener">Liebe</a> bei <a class="ber" href="https://www.visitberlin.de/de" target="_blank" rel="noopener">Berlin</a>.</p>
+<p class="bio">Ich führe <a class="stars" href="https://careers.snowflake.com/us/en/blogarticle/snowflake-berlin-a-peek-inside-our-engineering-hub" target="_blank" rel="noopener">menschliche Stars</a> und <a class="cortex" href="https://www.snowflake.com/en/product/features/cortex/" target="_blank" rel="noopener">künstliche Gehirne</a>: am Tag bei <span class="nb"><a class="snow" href="https://www.snowflake.com/en/company/overview/about-snowflake/" target="_blank" rel="noopener">Snowflake</a> | Ex-Amazon,</span> in der Nacht bei <a class="heinz" href="https://hard-felt.com/de/about/#human" target="_blank" rel="noopener">den Heinzelmännchen</a>. Ich bin <a class="iron" href="https://www.ironman.com/" target="_blank" rel="noopener">Ironman</a>-Finisher, <a class="photo" href="https://www.instagram.com/helmut.hoffer.von.ankershoffen/" target="_blank" rel="me noopener">fotografiere</a> und lebe mit meiner <a class="love" href="https://www.linkedin.com/in/sandra-hoffer-von-ankershoffen/" target="_blank" rel="noopener">Liebe</a> bei <a class="ber" href="https://www.visitberlin.de/de" target="_blank" rel="noopener">Berlin</a>.</p>
 <div class="player" data-src="/assets/audio/berlin-evening-singularity.mp3" data-film="/assets/video/lenses-berlin-evening.mp4">
 <button type="button" data-play="Abspielen: Berlin Evening: Singularity" data-pause="Pause: Berlin Evening: Singularity" aria-label="Abspielen: Berlin Evening: Singularity" hidden><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path class="p1" d="M8.200 5.200v13.600L19.400 12z" stroke="currentColor" stroke-width="2.200" stroke-linejoin="round"/><path class="p2" d="M8.400 6v12M15.600 6v12" fill="none" stroke="currentColor" stroke-width="3.600" stroke-linecap="round"/></svg></button>
 <span class="tune" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M9 17.500V5.500l10-2v12" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/><ellipse cx="6.600" cy="17.600" rx="2.700" ry="2.200" fill="currentColor"/><ellipse cx="16.600" cy="15.600" rx="2.700" ry="2.200" fill="currentColor"/></svg>Berlin Evening: Singularity</span>
@@ -497,19 +506,20 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
 <li><a href="https://dev.to/helmut_hoffer_von_ankershoffen" target="_blank" rel="me noopener" aria-label="DEV: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M7.42 10.05c-.18-.16-.46-.23-.84-.23H6l.02 2.44.04 2.45.56-.02c.41 0 .63-.07.83-.26.24-.24.26-.36.26-2.2 0-1.91-.02-1.96-.29-2.18zM0 4.94v14.12h24V4.94H0zM8.56 15.3c-.44.58-1.06.77-2.53.77H4.71V8.53h1.4c1.67 0 2.16.18 2.6.9.27.43.29.6.32 2.57.05 2.23-.02 2.73-.47 3.3zm5.09-5.47h-2.47v1.77h1.52v1.28l-.72.04-.75.03v1.77l1.22.03 1.2.04v1.28h-1.6c-1.53 0-1.6-.01-1.87-.3l-.3-.28v-3.16c0-3.02.01-3.18.25-3.48.23-.31.25-.31 1.88-.31h1.64v1.3zm4.68 5.45c-.17.43-.64.79-1 .79-.18 0-.45-.15-.67-.39-.32-.32-.45-.63-.82-2.08l-.9-3.39-.45-1.67h.76c.4 0 .75.02.75.05 0 .06 1.16 4.54 1.26 4.83.04.15.32-.7.73-2.3l.66-2.52.74-.04c.4-.02.73 0 .73.04 0 .14-1.67 6.38-1.8 6.68z"/></svg><span>DEV</span></a></li>
 <li><a href="https://www.crunchbase.com/person/helmut-hoffer-von-ankershoffen" target="_blank" rel="me noopener" aria-label="Crunchbase: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M21.6 0H2.4A2.41 2.41 0 0 0 0 2.4v19.2A2.41 2.41 0 0 0 2.4 24h19.2a2.41 2.41 0 0 0 2.4-2.4V2.4A2.41 2.41 0 0 0 21.6 0zM7.045 14.465A2.11 2.11 0 0 0 9.84 13.42h1.66a3.69 3.69 0 1 1 0-1.75H9.84a2.11 2.11 0 1 0-2.795 2.795zm11.345.845a3.55 3.55 0 0 1-1.06.63 3.68 3.68 0 0 1-3.39-.38v.38h-1.51V5.37h1.5v4.11a3.74 3.74 0 0 1 1.8-.63H16a3.67 3.67 0 0 1 2.39 6.46zm-.223-2.766a2.104 2.104 0 1 1-4.207 0 2.104 2.104 0 0 1 4.207 0z"/></svg><span>Crunchbase</span></a></li>
 <li><a href="https://x.com/h_ankershoffen" target="_blank" rel="me noopener" aria-label="X: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg><span>X</span></a></li>
+<li><a href="https://www.threads.com/@helmut.hoffer.von.ankershoffen" target="_blank" rel="me noopener" aria-label="Threads: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg><span>Threads</span></a></li>
 <li><a href="https://medium.com/@helmut_hoffer.von.ankershoffen" target="_blank" rel="me noopener" aria-label="Medium: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M13.540 12a6.800 6.800 0 0 1-6.770 6.820A6.800 6.800 0 0 1 0 12a6.800 6.800 0 0 1 6.770-6.820A6.800 6.800 0 0 1 13.540 12zM20.960 12c0 3.540-1.510 6.420-3.380 6.420S14.200 15.540 14.200 12s1.510-6.420 3.380-6.420 3.380 2.880 3.380 6.420M24 12c0 3.170-.530 5.750-1.190 5.750S21.620 15.170 21.620 12s.530-5.750 1.190-5.750S24 8.830 24 12z"/></svg><span>Medium</span></a></li>
 <li><a href="https://www.reddit.com/user/helmuthva" target="_blank" rel="me noopener" aria-label="Reddit: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C.775 23.225 1.097 24 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0Zm4.388 3.199c1.104 0 1.999.895 1.999 1.999 0 1.105-.895 2-1.999 2-.946 0-1.739-.657-1.947-1.539v.002c-1.147.162-2.032 1.15-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363.473-.363 1.064-.58 1.707-.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117-.655 2.081-1.601 2.531-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87-.954-.447-1.614-1.415-1.614-2.538 0-1.548 1.255-2.802 2.803-2.802.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01c0-1.663 1.263-3.034 2.88-3.207.188-.911.993-1.595 1.959-1.595Zm-8.085 8.376c-.784 0-1.459.78-1.506 1.797-.047 1.016.64 1.429 1.426 1.429.786 0 1.371-.369 1.418-1.385.047-1.017-.553-1.841-1.338-1.841Zm7.406 0c-.786 0-1.385.824-1.338 1.841.047 1.017.634 1.385 1.418 1.385.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797Zm-3.703 4.013c-.974 0-1.907.048-2.77.135-.147.015-.241.168-.183.305.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47-.81 2.953-1.964.057-.137-.037-.29-.184-.305-.863-.087-1.795-.135-2.769-.135Z"/></svg><span>Reddit</span></a></li>
 <li><a href="https://www.facebook.com/helmut.hoffer.von.ankershoffen" target="_blank" rel="me noopener" aria-label="Facebook: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg><span>Facebook</span></a></li>
 <li><a href="https://www.instagram.com/helmut.hoffer.von.ankershoffen/" target="_blank" rel="me noopener" aria-label="Instagram: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg><span>Instagram</span></a></li>
 <li><a href="https://www.pinterest.com/helmut_hoffer_von_ankershoffen/" target="_blank" rel="me noopener" aria-label="Pinterest: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/></svg><span>Pinterest</span></a></li>
+<li><a href="https://www.fotocommunity.de/fotograf/helmut-hoffer-von-ankershoffen/2425514" target="_blank" rel="me noopener" aria-label="fotocommunity: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8.2 3.5 6.6 6H3a2.5 2.5 0 0 0-2.5 2.5v9.6A2.5 2.5 0 0 0 3 20.600h18a2.500 2.500 0 0 0 2.500-2.500V8.500A2.500 2.500 0 0 0 21 6h-3.600l-1.600-2.500zM12 8a5.200 5.200 0 1 1 0 10.400A5.200 5.200 0 0 1 12 8zm0 2.400a2.800 2.800 0 1 0 0 5.600 2.800 2.800 0 0 0 0-5.600z"/></svg><span>fotocommunity</span></a></li>
 <li><a href="https://soundcloud.com/h-hoffer-von-ankershoffen" target="_blank" rel="me noopener" aria-label="SoundCloud: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M23.999 14.165c-.052 1.796-1.612 3.169-3.4 3.169h-8.18a.68.68 0 0 1-.675-.683V7.862a.747.747 0 0 1 .452-.724s.75-.513 2.333-.513a5.364 5.364 0 0 1 2.763.755 5.433 5.433 0 0 1 2.57 3.54c.282-.08.574-.121.868-.12.884 0 1.73.358 2.347.992s.948 1.49.922 2.373ZM10.721 8.421c.247 2.98.427 5.697 0 8.672a.264.264 0 0 1-.53 0c-.395-2.946-.22-5.718 0-8.672a.264.264 0 0 1 .53 0ZM9.072 9.448c.285 2.659.37 4.986-.006 7.655a.277.277 0 0 1-.55 0c-.331-2.63-.256-5.02 0-7.655a.277.277 0 0 1 .556 0Zm-1.663-.257c.27 2.726.39 5.171 0 7.904a.266.266 0 0 1-.532 0c-.38-2.69-.257-5.21 0-7.904a.266.266 0 0 1 .532 0Zm-1.647.77a26.108 26.108 0 0 1-.008 7.147.272.272 0 0 1-.542 0 27.955 27.955 0 0 1 0-7.147.275.275 0 0 1 .55 0Zm-1.67 1.769c.421 1.865.228 3.5-.029 5.388a.257.257 0 0 1-.514 0c-.21-1.858-.398-3.549 0-5.389a.272.272 0 0 1 .543 0Zm-1.655-.273c.388 1.897.26 3.508-.01 5.412-.026.28-.514.283-.54 0-.244-1.878-.347-3.54-.01-5.412a.283.283 0 0 1 .56 0Zm-1.668.911c.4 1.268.257 2.292-.026 3.572a.257.257 0 0 1-.514 0c-.241-1.262-.354-2.312-.023-3.572a.283.283 0 0 1 .563 0Z"/></svg><span>SoundCloud</span></a></li>
 <li><a href="https://www.youtube.com/user/helmhva" target="_blank" rel="me noopener" aria-label="YouTube: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><span>YouTube</span></a></li>
 <li><a href="https://vimeo.com/ankershoffen" target="_blank" rel="me noopener" aria-label="Vimeo: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M23.9765 6.4168c-.105 2.338-1.739 5.5429-4.894 9.6088-3.2679 4.247-6.0258 6.3699-8.2898 6.3699-1.409 0-2.578-1.294-3.553-3.881l-1.9179-7.1138c-.719-2.584-1.488-3.878-2.312-3.878-.179 0-.806.378-1.8809 1.132l-1.129-1.457a315.06 315.06 0 003.501-3.1279c1.579-1.368 2.765-2.085 3.5539-2.159 1.867-.18 3.016 1.1 3.447 3.838.465 2.953.789 4.789.971 5.5069.5389 2.45 1.1309 3.674 1.7759 3.674.502 0 1.256-.796 2.265-2.385 1.004-1.589 1.54-2.797 1.612-3.628.144-1.371-.395-2.061-1.614-2.061-.574 0-1.167.121-1.777.391 1.186-3.8679 3.434-5.7568 6.7619-5.6368 2.4729.06 3.6279 1.664 3.4929 4.7969z"/></svg><span>Vimeo</span></a></li>
 <li><a href="https://www.twitch.tv/helmut_ankershoffen" target="_blank" rel="me noopener" aria-label="Twitch: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg><span>Twitch</span></a></li>
-<li><a href="https://www.fotocommunity.de/fotograf/helmut-hoffer-von-ankershoffen/2425514" target="_blank" rel="me noopener" aria-label="fotocommunity: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8.2 3.5 6.6 6H3a2.5 2.5 0 0 0-2.5 2.5v9.6A2.5 2.5 0 0 0 3 20.600h18a2.500 2.500 0 0 0 2.500-2.500V8.500A2.500 2.500 0 0 0 21 6h-3.600l-1.600-2.500zM12 8a5.200 5.200 0 1 1 0 10.400A5.200 5.200 0 0 1 12 8zm0 2.400a2.800 2.800 0 1 0 0 5.600 2.800 2.800 0 0 0 0-5.600z"/></svg><span>fotocommunity</span></a></li>
 <li><a href="https://stream.hoffer-von-ankershoffen.me/" target="_blank" rel="me noopener" aria-label="Stream: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" d="M1.8 6.2c3.4-3.4 6.8 3.4 10.2 0s6.8 3.4 10.2 0M1.8 12c3.4-3.4 6.8 3.4 10.2 0s6.8 3.4 10.2 0M1.8 17.8c3.4-3.4 6.8 3.4 10.2 0s6.8 3.4 10.2 0"/></svg><span>Stream</span></a></li>
-<li><a href="https://www.strava.com/athletes/helmut-hoffer-von-ankershoffen" target="_blank" rel="me noopener" aria-label="Strava: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M15.387 17.944l-2.089-4.116h-3.065L15.387 24l5.15-10.172h-3.066m-7.008-5.599l2.836 5.598h4.172L10.463 0l-7 13.828h4.169"/></svg><span>Strava</span></a></li>
 <li><a href="https://www.openstreetmap.org/user/helmut_hoffer_von_ankershoffen" target="_blank" rel="me noopener" aria-label="OpenStreetMap: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M2.500 6.200 9 3.800v14l-6.500 2.400zM9 3.800l6 2.400v14l-6-2.400M15 6.200l6.500-2.400v14L15 20.200" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linejoin="round"/></svg><span>OpenStreetMap</span></a></li>
+<li><a href="https://www.strava.com/athletes/helmut-hoffer-von-ankershoffen" target="_blank" rel="me noopener" aria-label="Strava: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M15.387 17.944l-2.089-4.116h-3.065L15.387 24l5.15-10.172h-3.066m-7.008-5.599l2.836 5.598h4.172L10.463 0l-7 13.828h4.169"/></svg><span>Strava</span></a></li>
 <li><a href="https://www.amazon.de/gp/profile/amzn1.account.AEMOOZ3K2XBJWDYONDZ3VEG3DOVA" target="_blank" rel="me noopener" aria-label="Amazon: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M.045 18.02c.072-.116.187-.124.348-.022 3.636 2.11 7.594 3.166 11.87 3.166 2.852 0 5.668-.533 8.447-1.595l.315-.14c.138-.06.234-.1.293-.13.226-.088.39-.046.525.13.12.174.09.336-.12.48-.256.19-.6.41-1.006.654-1.244.743-2.64 1.316-4.185 1.726a17.617 17.617 0 01-10.951-.577 17.88 17.88 0 01-5.43-3.35c-.1-.074-.151-.15-.151-.22 0-.047.021-.09.051-.13zm6.565-6.218c0-1.005.247-1.863.743-2.577.495-.71 1.17-1.25 2.04-1.615.796-.335 1.756-.575 2.912-.72.39-.046 1.033-.103 1.92-.174v-.37c0-.93-.105-1.558-.3-1.875-.302-.43-.78-.65-1.44-.65h-.182c-.48.046-.896.196-1.246.46-.35.27-.575.63-.675 1.096-.06.3-.206.465-.435.51l-2.52-.315c-.248-.06-.372-.18-.372-.39 0-.046.007-.09.022-.15.247-1.29.855-2.25 1.82-2.88.976-.616 2.1-.975 3.39-1.05h.54c1.65 0 2.957.434 3.888 1.29.135.15.27.3.405.48.12.165.224.314.283.45.075.134.15.33.195.57.06.254.105.42.135.51.03.104.062.3.076.615.01.313.02.493.02.553v5.28c0 .376.06.72.165 1.036.105.313.21.54.315.674l.51.674c.09.136.136.256.136.36 0 .12-.06.226-.18.314-1.2 1.05-1.86 1.62-1.963 1.71-.165.135-.375.15-.63.045a6.062 6.062 0 01-.526-.496l-.31-.347a9.391 9.391 0 01-.317-.42l-.3-.435c-.81.886-1.603 1.44-2.4 1.665-.494.15-1.093.227-1.83.227-1.11 0-2.04-.343-2.76-1.034-.72-.69-1.08-1.665-1.08-2.94l-.05-.076zm3.753-.438c0 .566.14 1.02.425 1.364.285.34.675.512 1.155.512.045 0 .106-.007.195-.02.09-.016.134-.023.166-.023.614-.16 1.08-.553 1.424-1.178.165-.28.285-.58.36-.91.09-.32.12-.59.135-.8.015-.195.015-.54.015-1.005v-.54c-.84 0-1.484.06-1.92.18-1.275.36-1.92 1.17-1.92 2.43l-.035-.02zm9.162 7.027c.03-.06.075-.11.132-.17.362-.243.714-.41 1.05-.5a8.094 8.094 0 011.612-.24c.14-.012.28 0 .41.03.65.06 1.05.168 1.172.33.063.09.099.228.099.39v.15c0 .51-.149 1.11-.424 1.8-.278.69-.664 1.248-1.156 1.68-.073.06-.14.09-.197.09-.03 0-.06 0-.09-.012-.09-.044-.107-.12-.064-.24.54-1.26.806-2.143.806-2.64 0-.15-.03-.27-.087-.344-.145-.166-.55-.257-1.224-.257-.243 0-.533.016-.87.046-.363.045-.7.09-1 .135-.09 0-.148-.014-.18-.044-.03-.03-.036-.047-.02-.077 0-.017.006-.03.02-.063v-.06z"/></svg><span>Amazon</span></a></li>
 <li><a href="https://www.helmguild.com/de/helmut-hoffer-von-ankershoffen/" target="_blank" rel="me noopener" aria-label="helmguild: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><circle cx="12" cy="12" r="7"/><path d="M12 1.5v21M1.5 12h21M4.6 4.6l14.8 14.8M19.4 4.6 4.6 19.4"/></g></svg><span>helmguild</span></a></li>
 <li><a href="https://hard-felt.com/de/about/#human" target="_blank" rel="me noopener" aria-label="Hard Felt: Helmut Hoffer von Ankershoffen"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M15.800.8c-1.500-.6-3 .1-3.800 1.500C10.200 5.600 7 11 4.200 14.400c-.7.900-.2 2.100.9 2.200 4.600.5 9.200.5 13.800 0 1.100-.1 1.600-1.300.9-2.200-2.200-2.700-4.300-6.500-5.600-9.300.6-.3 1.300-.2 1.900.3 1-.9 1.200-3.900-.3-4.600z"/><circle cx="12" cy="20.300" r="2.900"/></svg><span>Hard Felt</span></a></li>
@@ -562,6 +572,6 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
 </div>
 </section>
 </main>
-<footer>© 2026 Helmut Hoffer von Ankershoffen <a href="/de/imprint/">Impressum</a> <a href="/de/privacy/">Datenschutz</a></footer>
+<footer>© 2023–<span class="yr">2026</span> Helmut Hoffer von Ankershoffen <a href="/de/imprint/">Impressum</a> <a href="/de/privacy/">Datenschutz</a></footer><script>document.querySelectorAll(".yr").forEach(e=>{e.textContent=Math.max(2026,new Date().getFullYear())})</script>
 </body>
 </html>
