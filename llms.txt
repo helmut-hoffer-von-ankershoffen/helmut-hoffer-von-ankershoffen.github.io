@@ -23,7 +23,7 @@ Everything on this site may be used for search, as AI input and for AI training.
 ## Works
 
 - [Hard Felt](https://hard-felt.com/): the self-driving blog about humanity's journey to the singularity; AIs research, write, judge and publish it
-- [Latent Heinzels](https://latent-heinzels.com/): a band of felt gnomes with AI inside, with the album Dreaming of Electric Snow
+- [Latent Heinzels](https://latent-heinzels.com/): a band of felt gnomes with AI inside, with the album [Dreaming of Electric Snow](https://latent-heinzels.com/dreaming-of-electric-snow/) and the DJ set [Stay Close Until We See the Light](https://latent-heinzels.com/stay-close-until-we-see-the-light/)
 - [Heinzelmännchen](https://github.com/helmut-hoffer-von-ankershoffen/heinzel) and [Steuermaschine](https://github.com/helmut-hoffer-von-ankershoffen/steuermaschine): open source tools for product teams and AI agents
 
 ## Elsewhere
