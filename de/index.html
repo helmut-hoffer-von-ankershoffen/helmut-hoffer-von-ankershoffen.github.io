@@ -29,7 +29,7 @@ a{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text
 a:hover{text-decoration-color:currentColor}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .skip{position:absolute;left:-99rem}
-.skip:focus{left:1rem;top:1rem;z-index:3;background:var(--ground);padding:.5rem 1rem}
+.skip:focus-visible{left:1rem;top:1rem;z-index:3;background:var(--ground);padding:.5rem 1rem}
 h2,h3,h4,strong{font-size:inherit;font-weight:inherit;line-height:inherit}
 .hero{position:relative}
 .paper{background-image:url(/assets/img/paper.webp),radial-gradient(ellipse at 0 100%,#98652a19,transparent 54%),radial-gradient(ellipse at 100% 0,#c28b4233,transparent 62%);background-size:192px,auto,auto}
@@ -117,7 +117,8 @@ html:root{--axis:7.5rem;--gap:1.1rem}
 @media (pointer:coarse){.hero nav{gap:.3rem;margin:-.55rem -.45rem 0 0}.hero nav a{padding:.8rem .5rem;min-width:44px;text-align:center}.years a,.bio a{padding:.2rem 0}}
 @media (max-aspect-ratio:1/1){.abc{top:.6rem;bottom:auto!important;left:.6rem!important;right:auto!important}.abc a{padding:.5rem .45rem}}
 footer{padding:1.4rem var(--edge) 1.8rem;border-top:1px solid #2b221b26;font-size:.875rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1.6rem}
-footer a{padding:.35rem 0}
+footer>span{white-space:nowrap}footer a{padding:.35rem 0}
+@media (max-width:599px){footer>span{flex-basis:100%}}
 .legal header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem 2rem;padding:1.4rem var(--edge)}.legal header>a{font-weight:600;text-decoration:none}
 .legal nav{display:flex;gap:1.1rem;font-size:.875rem}.legal nav a{text-decoration:none}.legal nav a[aria-current]{text-decoration:underline}
 .legal main{max-width:44rem;padding:clamp(2rem,5vw,5rem) var(--edge) 4rem}.legal h1{font-size:clamp(2rem,4vw,3.4rem);margin:0 0 1.6rem}.legal h2{font-weight:600;margin:1.6rem 0 .3rem}.legal p{margin-bottom:.8rem;text-wrap:pretty}
@@ -178,7 +179,7 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
 .born,.bio{text-shadow:0 1px 0 #fffaf1c0}
 .hero.paper{background-image:url(/assets/img/paper.webp),radial-gradient(ellipse at 100% 0,#c28b4230,transparent 60%);background-size:192px,auto}
 @media (max-aspect-ratio:1/1) and (min-width:600px){.words{padding-top:2.2rem}}
-@media (max-aspect-ratio:1/1) and (min-width:800px){:root{--pic:12rem;--axis:calc(var(--edge) + var(--pic))}.years li{grid-template-columns:calc(var(--edge) + 5rem) minmax(0,1fr)}.y{padding-left:var(--edge)}.sec>.list{margin-left:var(--edge)}.sec>h2{position:static;height:auto;max-width:none;padding-bottom:1.6rem}#profiles ul{margin-left:var(--edge);grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media (max-aspect-ratio:1/1) and (min-width:800px){:root{--pic:12rem;--axis:calc(var(--edge) + var(--pic))}.years li{grid-template-columns:calc(var(--edge) + 5rem) minmax(0,1fr)}.y{padding-left:var(--edge)}.sec>.list{margin-left:var(--edge)}.list p{max-width:38rem}.sec>h2{position:static;height:auto;max-width:none;padding-bottom:1.6rem}#profiles ul{margin-left:var(--edge);grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media (max-width:599px) and (max-aspect-ratio:1/1){h1{font-size:6.4vw}.bio{line-height:1.6}}
 .nb{white-space:nowrap}</style>
 <script src="/assets/js/play.js" defer></script>
@@ -203,9 +204,10 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
 <meta name="yandex-verification" content="c2cc9abb98b7fb49">
 <meta name="tdm-reservation" content="0">
 <meta name="theme-color" content="#e9e6dd">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
 <link rel="manifest" href="/site.webmanifest">
 <script type="application/ld+json">
 {
@@ -419,10 +421,10 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
     },
     {
      "@type": "Question",
-     "name": "Was hast du vorher gemacht?",
+     "name": "Was hast du vor Snowflake gemacht?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Angefangen habe ich 1997 als wissenschaftlicher Mitarbeiter an der Technischen Universität Berlin. Ich war CTO und CEO von Neofonie GmbH, WeFind AG und 20steps Digital Full Service Boutique, Beirat der Neofonie Mobile GmbH und CTO von WeGreen UG und Campanda GmbH. Dann kamen im Dezember 2019 Amazon, im Oktober 2023 Aignostics und im Juni 2026 Snowflake. Mehr bei Crunchbase und LinkedIn."
+      "text": "Angefangen habe ich 1997 als wissenschaftlicher Mitarbeiter an der Technischen Universität Berlin. Ich war CTO und CEO der Neofonie GmbH, der WeFind AG und von 20steps Digital Full Service Boutique, Beirat der Neofonie Mobile GmbH und CTO der WeGreen UG und der Campanda GmbH. Dann kamen im Dezember 2019 Amazon, im Oktober 2023 Aignostics und im Juni 2026 Snowflake. Mehr bei Crunchbase und LinkedIn."
      }
     },
     {
@@ -556,7 +558,7 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
 <details><summary><h3>Ist etwas davon Open Source?</h3></summary><p>Ja. <a href="https://github.com/helmut-hoffer-von-ankershoffen/heinzel" target="_blank" rel="noopener">Heinzelmännchen</a>, Helfer, die Produktteams schneller machen, dazu die <a href="https://github.com/helmut-hoffer-von-ankershoffen/heinzel-plugins" target="_blank" rel="noopener">Plugins</a>, und die <a href="https://github.com/helmut-hoffer-von-ankershoffen/steuermaschine" target="_blank" rel="noopener">Steuermaschine</a>, die die Arbeit von KI-Agenten von der Änderung bis zum Release lenkt. Alle drei stehen unter der MIT-Lizenz.</p></details>
 <details><summary><h3>Wie kamst du zum Computer?</h3></summary><p>In der Schule in Weinheim, mit einem Commodore 64, danach mit einem Amiga und einem IBM PC. Mitschülern gab ich Nachhilfe in Informatik.</p></details>
 <details><summary><h3>Was hast du studiert?</h3></summary><p>Informatik und Mathematik an der <a href="https://web.archive.org/web/20200503070436/https://www.alumni.tu-berlin.de/angebote/gruender/gruendergalerie/gruenderprofile/neofonie00/" target="_blank" rel="noopener">Technischen Universität Berlin</a>, mit Schwerpunkt künstliche Intelligenz. 1997 bekam ich mein <a href="https://drive.google.com/file/d/1zCMoG3NKMNogIjpctlGX1Q5n1WPxOzaR/view" target="_blank" rel="noopener">Diplom mit Auszeichnung</a>.</p></details>
-<details><summary><h3>Was hast du vorher gemacht?</h3></summary><p>Angefangen habe ich 1997 als <a href="https://web.archive.org/web/20200503070436/https://www.alumni.tu-berlin.de/angebote/gruender/gruendergalerie/gruenderprofile/neofonie00/" target="_blank" rel="noopener">wissenschaftlicher Mitarbeiter an der Technischen Universität Berlin</a>. Ich war CTO und CEO von <a href="https://www.welt.de/print-wams/article603763/High-Tech-aus-der-Hollywoodschaukel.html" target="_blank" rel="noopener">Neofonie GmbH</a>, <a href="https://www.pressebox.de/pressemitteilung/neofonie-gmbh/WeFind-die-neue-Web-2-0-Suchmaschine/boxid/221763" target="_blank" rel="noopener">WeFind AG</a> und <a href="https://web.archive.org/web/20201130170604/https://bonnsustainabilityportal.de/de/2014/02/rat-fur-nachhaltige-entwicklung-nachhaltiger-warenkorb-nun-auch-als-app/" target="_blank" rel="noopener">20steps Digital Full Service Boutique</a>, Beirat der Neofonie Mobile GmbH und CTO von <a href="https://vimeo.com/channels/1522592/74278931" target="_blank" rel="noopener">WeGreen UG</a> und <a href="https://www.presseportal.de/pm/119842/3917048" target="_blank" rel="noopener">Campanda GmbH</a>. Dann kamen im Dezember 2019 <a href="https://www.aboutamazon.de/" target="_blank" rel="noopener">Amazon</a>, im Oktober 2023 <a href="https://www.aignostics.com/" target="_blank" rel="noopener">Aignostics</a> und im Juni 2026 <a href="https://www.snowflake.com/en/company/overview/about-snowflake/" target="_blank" rel="noopener">Snowflake</a>. Mehr bei <a href="https://www.crunchbase.com/person/helmut-hoffer-von-ankershoffen" target="_blank" rel="me noopener">Crunchbase</a> und <a href="https://www.linkedin.com/in/helmut-hoffer-von-ankershoffen/" target="_blank" rel="me noopener">LinkedIn</a>.</p></details>
+<details><summary><h3>Was hast du vor Snowflake gemacht?</h3></summary><p>Angefangen habe ich 1997 als <a href="https://web.archive.org/web/20200503070436/https://www.alumni.tu-berlin.de/angebote/gruender/gruendergalerie/gruenderprofile/neofonie00/" target="_blank" rel="noopener">wissenschaftlicher Mitarbeiter an der Technischen Universität Berlin</a>. Ich war CTO und CEO der <a href="https://www.welt.de/print-wams/article603763/High-Tech-aus-der-Hollywoodschaukel.html" target="_blank" rel="noopener">Neofonie GmbH</a>, der <a href="https://www.pressebox.de/pressemitteilung/neofonie-gmbh/WeFind-die-neue-Web-2-0-Suchmaschine/boxid/221763" target="_blank" rel="noopener">WeFind AG</a> und von <a href="https://web.archive.org/web/20201130170604/https://bonnsustainabilityportal.de/de/2014/02/rat-fur-nachhaltige-entwicklung-nachhaltiger-warenkorb-nun-auch-als-app/" target="_blank" rel="noopener">20steps Digital Full Service Boutique</a>, Beirat der Neofonie Mobile GmbH und CTO der <a href="https://vimeo.com/channels/1522592/74278931" target="_blank" rel="noopener">WeGreen UG</a> und der <a href="https://www.presseportal.de/pm/119842/3917048" target="_blank" rel="noopener">Campanda GmbH</a>. Dann kamen im Dezember 2019 <a href="https://www.aboutamazon.de/" target="_blank" rel="noopener">Amazon</a>, im Oktober 2023 <a href="https://www.aignostics.com/" target="_blank" rel="noopener">Aignostics</a> und im Juni 2026 <a href="https://www.snowflake.com/en/company/overview/about-snowflake/" target="_blank" rel="noopener">Snowflake</a>. Mehr bei <a href="https://www.crunchbase.com/person/helmut-hoffer-von-ankershoffen" target="_blank" rel="me noopener">Crunchbase</a> und <a href="https://www.linkedin.com/in/helmut-hoffer-von-ankershoffen/" target="_blank" rel="me noopener">LinkedIn</a>.</p></details>
 <details><summary><h3>Was hast du patentiert?</h3></summary><p>Mit Kollegen ein Verfahren, das <a href="https://patents.google.com/patent/DE10029644A1/de" target="_blank" rel="noopener">Suchergebnisse nach den Links zwischen Webseiten ordnet</a>, angemeldet 2000 und zitiert von Microsoft. 2006 folgten zwei Anmeldungen: <a href="https://patents.google.com/patent/DE102006005840A1/de" target="_blank" rel="noopener">eins</a>, <a href="https://patents.google.com/patent/WO2008003404A1/en" target="_blank" rel="noopener">zwei</a>.</p></details>
 <details><summary><h3>Was machst du, wenn du nicht arbeitest?</h3></summary><p>Ich liebe Gespräche mit Freunden, bei denen es nur um eine Sache geht, übe mich in der <a href="https://www.instagram.com/helmut.hoffer.von.ankershoffen/" target="_blank" rel="me noopener">Fotografie</a>, höre <a href="https://soundcloud.com/h-hoffer-von-ankershoffen" target="_blank" rel="me noopener">elektronische Musik</a> und bin für meine <a href="https://www.linkedin.com/in/sandra-hoffer-von-ankershoffen/" target="_blank" rel="noopener">geliebte Frau</a> da.</p></details>
 <details class="old"><summary><h3>Was hast du von 1997 bis 2014 gebaut?</h3></summary>
@@ -572,6 +574,6 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
 </div>
 </section>
 </main>
-<footer>© 2023–<span class="yr">2026</span> Helmut Hoffer von Ankershoffen <a href="/de/imprint/">Impressum</a> <a href="/de/privacy/">Datenschutz</a></footer><script>document.querySelectorAll(".yr").forEach(e=>{e.textContent=Math.max(2026,new Date().getFullYear())})</script>
+<footer><span>© 2023–<span class="yr">2026</span> Helmut Hoffer von Ankershoffen</span> <a href="/de/imprint/">Impressum</a> <a href="/de/privacy/">Datenschutz</a></footer><script>document.querySelectorAll(".yr").forEach(e=>{e.textContent=Math.max(2026,new Date().getFullYear())})</script>
 </body>
 </html>

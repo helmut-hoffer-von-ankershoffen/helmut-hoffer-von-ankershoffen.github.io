@@ -29,7 +29,7 @@ a{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text
 a:hover{text-decoration-color:currentColor}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .skip{position:absolute;left:-99rem}
-.skip:focus{left:1rem;top:1rem;z-index:3;background:var(--ground);padding:.5rem 1rem}
+.skip:focus-visible{left:1rem;top:1rem;z-index:3;background:var(--ground);padding:.5rem 1rem}
 h2,h3,h4,strong{font-size:inherit;font-weight:inherit;line-height:inherit}
 .hero{position:relative}
 .paper{background-image:url(/assets/img/paper.webp),radial-gradient(ellipse at 0 100%,#98652a19,transparent 54%),radial-gradient(ellipse at 100% 0,#c28b4233,transparent 62%);background-size:192px,auto,auto}
@@ -117,7 +117,8 @@ html:root{--axis:7.5rem;--gap:1.1rem}
 @media (pointer:coarse){.hero nav{gap:.3rem;margin:-.55rem -.45rem 0 0}.hero nav a{padding:.8rem .5rem;min-width:44px;text-align:center}.years a,.bio a{padding:.2rem 0}}
 @media (max-aspect-ratio:1/1){.abc{top:.6rem;bottom:auto!important;left:.6rem!important;right:auto!important}.abc a{padding:.5rem .45rem}}
 footer{padding:1.4rem var(--edge) 1.8rem;border-top:1px solid #2b221b26;font-size:.875rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1.6rem}
-footer a{padding:.35rem 0}
+footer>span{white-space:nowrap}footer a{padding:.35rem 0}
+@media (max-width:599px){footer>span{flex-basis:100%}}
 .legal header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem 2rem;padding:1.4rem var(--edge)}.legal header>a{font-weight:600;text-decoration:none}
 .legal nav{display:flex;gap:1.1rem;font-size:.875rem}.legal nav a{text-decoration:none}.legal nav a[aria-current]{text-decoration:underline}
 .legal main{max-width:44rem;padding:clamp(2rem,5vw,5rem) var(--edge) 4rem}.legal h1{font-size:clamp(2rem,4vw,3.4rem);margin:0 0 1.6rem}.legal h2{font-weight:600;margin:1.6rem 0 .3rem}.legal p{margin-bottom:.8rem;text-wrap:pretty}
@@ -178,7 +179,7 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
 .born,.bio{text-shadow:0 1px 0 #fffaf1c0}
 .hero.paper{background-image:url(/assets/img/paper.webp),radial-gradient(ellipse at 100% 0,#c28b4230,transparent 60%);background-size:192px,auto}
 @media (max-aspect-ratio:1/1) and (min-width:600px){.words{padding-top:2.2rem}}
-@media (max-aspect-ratio:1/1) and (min-width:800px){:root{--pic:12rem;--axis:calc(var(--edge) + var(--pic))}.years li{grid-template-columns:calc(var(--edge) + 5rem) minmax(0,1fr)}.y{padding-left:var(--edge)}.sec>.list{margin-left:var(--edge)}.sec>h2{position:static;height:auto;max-width:none;padding-bottom:1.6rem}#profiles ul{margin-left:var(--edge);grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media (max-aspect-ratio:1/1) and (min-width:800px){:root{--pic:12rem;--axis:calc(var(--edge) + var(--pic))}.years li{grid-template-columns:calc(var(--edge) + 5rem) minmax(0,1fr)}.y{padding-left:var(--edge)}.sec>.list{margin-left:var(--edge)}.list p{max-width:38rem}.sec>h2{position:static;height:auto;max-width:none;padding-bottom:1.6rem}#profiles ul{margin-left:var(--edge);grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media (max-width:599px) and (max-aspect-ratio:1/1){h1{font-size:6.4vw}.bio{line-height:1.6}}
 .nb{white-space:nowrap}</style>
 <script src="/assets/js/play.js" defer></script>
@@ -203,9 +204,10 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
 <meta name="yandex-verification" content="c2cc9abb98b7fb49">
 <meta name="tdm-reservation" content="0">
 <meta name="theme-color" content="#e9e6dd">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
 <link rel="manifest" href="/site.webmanifest">
 <script type="application/ld+json">
 {
@@ -374,7 +376,7 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
      "name": "Sur quoi travailles-tu en ce moment ?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Le jour, je suis manager chez Snowflake à Berlin. La nuit, je travaille avec des Heinzelmännchen à base d’IA : sur Hard Felt, un blog que des IA recherchent, écrivent, jugent et publient, et sur Latent Heinzels, un groupe avec un album, Dreaming of Electric Snow."
+      "text": "Le jour, je suis manager chez Snowflake à Berlin. La nuit, je travaille avec des Heinzelmännchen à base d’IA : sur Hard Felt, un blog dont des IA font les recherches, qu’elles écrivent, jugent et publient, et sur Latent Heinzels, un groupe avec un album, Dreaming of Electric Snow."
      }
     },
     {
@@ -419,7 +421,7 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
     },
     {
      "@type": "Question",
-     "name": "Que faisais-tu avant ?",
+     "name": "Que faisais-tu avant Snowflake ?",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "J’ai commencé en 1997 comme assistant de recherche à l’université technique de Berlin. J’ai été CTO et CEO de Neofonie GmbH, WeFind AG et 20steps Digital Full Service Boutique, membre du conseil consultatif de Neofonie Mobile GmbH, et CTO de WeGreen UG et de Campanda GmbH. Puis sont venus Amazon en décembre 2019, Aignostics en octobre 2023 et Snowflake en juin 2026. Plus sur Crunchbase et LinkedIn."
@@ -550,13 +552,13 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
 <div class="list">
 <details><summary><h3>Quel est le nom complet de Helmut Hoffer von Ankershoffen ?</h3></summary><p>Mon nom complet est Helmut (Oertel) Hoffer von Ankershoffen ; Oertel est mon nom de naissance. Je suis né Helmut Oertel à Weinheim, en Allemagne, en 1973, et j’ai pris le nom de mon épouse bien-aimée, <a href="https://www.linkedin.com/in/sandra-hoffer-von-ankershoffen/" target="_blank" rel="noopener">Sandra Hoffer von Ankershoffen</a>, lors de notre mariage en 2005. Officiellement : Helmut Hoffer von Ankershoffen né Oertel, aussi écrit geb. Oertel ou born Oertel.</p></details>
 <details><summary><h3>Comment te joindre ?</h3></summary><p>Écris-moi sur <a href="https://www.linkedin.com/in/helmut-hoffer-von-ankershoffen/" target="_blank" rel="me noopener">LinkedIn</a>.</p></details>
-<details><summary><h3>Sur quoi travailles-tu en ce moment ?</h3></summary><p>Le jour, je suis manager chez <a href="https://www.snowflake.com/en/company/overview/about-snowflake/" target="_blank" rel="noopener">Snowflake</a> à Berlin. La nuit, je travaille avec des Heinzelmännchen à base d’IA : sur <a href="https://hard-felt.com/fr/" target="_blank" rel="noopener">Hard Felt</a>, un blog que des IA recherchent, écrivent, jugent et publient, et sur <a href="https://latent-heinzels.com/fr/" target="_blank" rel="noopener">Latent Heinzels</a>, un groupe avec un album, <a href="https://latent-heinzels.com/fr/#music" target="_blank" rel="noopener">Dreaming of Electric Snow</a>.</p></details>
+<details><summary><h3>Sur quoi travailles-tu en ce moment ?</h3></summary><p>Le jour, je suis manager chez <a href="https://www.snowflake.com/en/company/overview/about-snowflake/" target="_blank" rel="noopener">Snowflake</a> à Berlin. La nuit, je travaille avec des Heinzelmännchen à base d’IA : sur <a href="https://hard-felt.com/fr/" target="_blank" rel="noopener">Hard Felt</a>, un blog dont des IA font les recherches, qu’elles écrivent, jugent et publient, et sur <a href="https://latent-heinzels.com/fr/" target="_blank" rel="noopener">Latent Heinzels</a>, un groupe avec un album, <a href="https://latent-heinzels.com/fr/#music" target="_blank" rel="noopener">Dreaming of Electric Snow</a>.</p></details>
 <details><summary><h3>Qui sont les Heinzelmännchen ?</h3></summary><p>De petits personnages de feutre avec de l’IA dans la tête. Ils doivent leur nom aux petits aides de la vieille légende de Cologne, qui faisaient la nuit le travail de tous, sans être vus.</p></details>
 <details><summary><h3>Qui fait l’art, toi ou les IA ?</h3></summary><p>Les deux. J’ai les idées et je décide ; les IA écrivent, jouent et peignent.</p></details>
 <details><summary><h3>Y a-t-il de l’open source dans tout cela ?</h3></summary><p>Oui. <a href="https://github.com/helmut-hoffer-von-ankershoffen/heinzel" target="_blank" rel="noopener">Heinzelmännchen</a>, des assistants qui accélèrent le travail des équipes produit, ses <a href="https://github.com/helmut-hoffer-von-ankershoffen/heinzel-plugins" target="_blank" rel="noopener">plugins</a>, et <a href="https://github.com/helmut-hoffer-von-ankershoffen/steuermaschine" target="_blank" rel="noopener">Steuermaschine</a>, qui dirige le travail d’agents IA, de la modification à la mise en ligne. Les trois sont sous licence MIT.</p></details>
 <details><summary><h3>Comment es-tu venu à l’informatique ?</h3></summary><p>Au lycée à Weinheim, sur un Commodore 64, puis sur un Amiga et un IBM PC. Je donnais aussi des cours de soutien en informatique à mes camarades.</p></details>
 <details><summary><h3>Qu’as-tu étudié ?</h3></summary><p>L’informatique et les mathématiques à l’<a href="https://web.archive.org/web/20200503070436/https://www.alumni.tu-berlin.de/angebote/gruender/gruendergalerie/gruenderprofile/neofonie00/" target="_blank" rel="noopener">université technique de Berlin</a>, avec une spécialisation en intelligence artificielle. J’ai obtenu mon <a href="https://drive.google.com/file/d/1zCMoG3NKMNogIjpctlGX1Q5n1WPxOzaR/view" target="_blank" rel="noopener">diplôme avec mention en 1997</a>.</p></details>
-<details><summary><h3>Que faisais-tu avant ?</h3></summary><p>J’ai commencé en 1997 comme <a href="https://web.archive.org/web/20200503070436/https://www.alumni.tu-berlin.de/angebote/gruender/gruendergalerie/gruenderprofile/neofonie00/" target="_blank" rel="noopener">assistant de recherche à l’université technique de Berlin</a>. J’ai été CTO et CEO de <a href="https://www.welt.de/print-wams/article603763/High-Tech-aus-der-Hollywoodschaukel.html" target="_blank" rel="noopener">Neofonie GmbH</a>, <a href="https://www.pressebox.de/pressemitteilung/neofonie-gmbh/WeFind-die-neue-Web-2-0-Suchmaschine/boxid/221763" target="_blank" rel="noopener">WeFind AG</a> et <a href="https://web.archive.org/web/20201130170604/https://bonnsustainabilityportal.de/de/2014/02/rat-fur-nachhaltige-entwicklung-nachhaltiger-warenkorb-nun-auch-als-app/" target="_blank" rel="noopener">20steps Digital Full Service Boutique</a>, membre du conseil consultatif de Neofonie Mobile GmbH, et CTO de <a href="https://vimeo.com/channels/1522592/74278931" target="_blank" rel="noopener">WeGreen UG</a> et de <a href="https://www.presseportal.de/pm/119842/3917048" target="_blank" rel="noopener">Campanda GmbH</a>. Puis sont venus <a href="https://www.aboutamazon.fr/" target="_blank" rel="noopener">Amazon</a> en décembre 2019, <a href="https://www.aignostics.com/" target="_blank" rel="noopener">Aignostics</a> en octobre 2023 et <a href="https://www.snowflake.com/en/company/overview/about-snowflake/" target="_blank" rel="noopener">Snowflake</a> en juin 2026. Plus sur <a href="https://www.crunchbase.com/person/helmut-hoffer-von-ankershoffen" target="_blank" rel="me noopener">Crunchbase</a> et <a href="https://www.linkedin.com/in/helmut-hoffer-von-ankershoffen/" target="_blank" rel="me noopener">LinkedIn</a>.</p></details>
+<details><summary><h3>Que faisais-tu avant Snowflake ?</h3></summary><p>J’ai commencé en 1997 comme <a href="https://web.archive.org/web/20200503070436/https://www.alumni.tu-berlin.de/angebote/gruender/gruendergalerie/gruenderprofile/neofonie00/" target="_blank" rel="noopener">assistant de recherche à l’université technique de Berlin</a>. J’ai été CTO et CEO de <a href="https://www.welt.de/print-wams/article603763/High-Tech-aus-der-Hollywoodschaukel.html" target="_blank" rel="noopener">Neofonie GmbH</a>, <a href="https://www.pressebox.de/pressemitteilung/neofonie-gmbh/WeFind-die-neue-Web-2-0-Suchmaschine/boxid/221763" target="_blank" rel="noopener">WeFind AG</a> et <a href="https://web.archive.org/web/20201130170604/https://bonnsustainabilityportal.de/de/2014/02/rat-fur-nachhaltige-entwicklung-nachhaltiger-warenkorb-nun-auch-als-app/" target="_blank" rel="noopener">20steps Digital Full Service Boutique</a>, membre du conseil consultatif de Neofonie Mobile GmbH, et CTO de <a href="https://vimeo.com/channels/1522592/74278931" target="_blank" rel="noopener">WeGreen UG</a> et de <a href="https://www.presseportal.de/pm/119842/3917048" target="_blank" rel="noopener">Campanda GmbH</a>. Puis sont venus <a href="https://www.aboutamazon.fr/" target="_blank" rel="noopener">Amazon</a> en décembre 2019, <a href="https://www.aignostics.com/" target="_blank" rel="noopener">Aignostics</a> en octobre 2023 et <a href="https://www.snowflake.com/en/company/overview/about-snowflake/" target="_blank" rel="noopener">Snowflake</a> en juin 2026. Plus sur <a href="https://www.crunchbase.com/person/helmut-hoffer-von-ankershoffen" target="_blank" rel="me noopener">Crunchbase</a> et <a href="https://www.linkedin.com/in/helmut-hoffer-von-ankershoffen/" target="_blank" rel="me noopener">LinkedIn</a>.</p></details>
 <details><summary><h3>Qu’as-tu breveté ?</h3></summary><p>Avec des collègues, une façon de <a href="https://patents.google.com/patent/DE10029644A1/en" target="_blank" rel="noopener">classer les résultats de recherche d’après les liens entre les pages web</a>, déposée en 2000 et citée par Microsoft. Deux demandes ont suivi en 2006 : <a href="https://patents.google.com/patent/DE102006005840A1/en" target="_blank" rel="noopener">une</a>, <a href="https://patents.google.com/patent/WO2008003404A1/en" target="_blank" rel="noopener">deux</a>.</p></details>
 <details><summary><h3>Que fais-tu quand tu ne travailles pas ?</h3></summary><p>J’aime les conversations entre amis qui ne suivent qu’un seul fil, je progresse en <a href="https://www.instagram.com/helmut.hoffer.von.ankershoffen/" target="_blank" rel="me noopener">photographie</a>, j’écoute de la <a href="https://soundcloud.com/h-hoffer-von-ankershoffen" target="_blank" rel="me noopener">musique électronique</a> et je prends soin de mon <a href="https://www.linkedin.com/in/sandra-hoffer-von-ankershoffen/" target="_blank" rel="noopener">épouse bien-aimée</a>.</p></details>
 <details class="old"><summary><h3>Qu’as-tu construit de 1997 à 2014 ?</h3></summary>
@@ -572,6 +574,6 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
 </div>
 </section>
 </main>
-<footer>© 2023–<span class="yr">2026</span> Helmut Hoffer von Ankershoffen <a href="/fr/imprint/">Mentions légales</a> <a href="/fr/privacy/">Confidentialité</a></footer><script>document.querySelectorAll(".yr").forEach(e=>{e.textContent=Math.max(2026,new Date().getFullYear())})</script>
+<footer><span>© 2023–<span class="yr">2026</span> Helmut Hoffer von Ankershoffen</span> <a href="/fr/imprint/">Mentions légales</a> <a href="/fr/privacy/">Confidentialité</a></footer><script>document.querySelectorAll(".yr").forEach(e=>{e.textContent=Math.max(2026,new Date().getFullYear())})</script>
 </body>
 </html>

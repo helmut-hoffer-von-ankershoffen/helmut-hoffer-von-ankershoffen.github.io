@@ -13,7 +13,7 @@ a{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text
 a:hover{text-decoration-color:currentColor}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .skip{position:absolute;left:-99rem}
-.skip:focus{left:1rem;top:1rem;z-index:3;background:var(--ground);padding:.5rem 1rem}
+.skip:focus-visible{left:1rem;top:1rem;z-index:3;background:var(--ground);padding:.5rem 1rem}
 h2,h3,h4,strong{font-size:inherit;font-weight:inherit;line-height:inherit}
 
 /* First screen: face, name, one sentence; a play sign, the languages in the corner. */
@@ -107,7 +107,8 @@ html:root{--axis:7.5rem;--gap:1.1rem}
 @media (pointer:coarse){.hero nav{gap:.3rem;margin:-.55rem -.45rem 0 0}.hero nav a{padding:.8rem .5rem;min-width:44px;text-align:center}.years a,.bio a{padding:.2rem 0}}
 
 footer{padding:1.4rem var(--edge) 1.8rem;border-top:1px solid #2b221b26;font-size:.875rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1.6rem}
-footer a{padding:.35rem 0}
+footer>span{white-space:nowrap}footer a{padding:.35rem 0}
+@media (max-width:599px){footer>span{flex-basis:100%}}
 .legal header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem 2rem;padding:1.4rem var(--edge)}.legal header>a{font-weight:600;text-decoration:none}
 .legal nav{display:flex;gap:1.1rem;font-size:.875rem}.legal nav a{text-decoration:none}.legal nav a[aria-current]{text-decoration:underline}
 .legal main{max-width:44rem;padding:clamp(2rem,5vw,5rem) var(--edge) 4rem}.legal h1{font-size:clamp(2rem,4vw,3.4rem);margin:0 0 1.6rem}.legal h2{font-weight:600;margin:1.6rem 0 .3rem}.legal p{margin-bottom:.8rem;text-wrap:pretty}
@@ -180,7 +181,7 @@ h1{color:#33281f;text-shadow:0 -.014em .008em #4f3218a0,0 .02em .01em #fffaf1}
 /* one sheet: the light falls in at the upper right and is gone before the fold */
 .hero.paper{background-image:url(/assets/img/paper.webp),radial-gradient(ellipse at 100% 0,#c28b4230,transparent 60%);background-size:192px,auto}
 @media (max-aspect-ratio:1/1) and (min-width:600px){.words{padding-top:2.2rem}}
-@media (max-aspect-ratio:1/1) and (min-width:800px){:root{--pic:12rem;--axis:calc(var(--edge) + var(--pic))}.years li{grid-template-columns:calc(var(--edge) + 5rem) minmax(0,1fr)}.y{padding-left:var(--edge)}.sec>.list{margin-left:var(--edge)}.sec>h2{position:static;height:auto;max-width:none;padding-bottom:1.6rem}#profiles ul{margin-left:var(--edge);grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media (max-aspect-ratio:1/1) and (min-width:800px){:root{--pic:12rem;--axis:calc(var(--edge) + var(--pic))}.years li{grid-template-columns:calc(var(--edge) + 5rem) minmax(0,1fr)}.y{padding-left:var(--edge)}.sec>.list{margin-left:var(--edge)}.list p{max-width:38rem}.sec>h2{position:static;height:auto;max-width:none;padding-bottom:1.6rem}#profiles ul{margin-left:var(--edge);grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media (max-width:599px) and (max-aspect-ratio:1/1){h1{font-size:6.4vw}.bio{line-height:1.6}}
 .nb{white-space:nowrap}
 
