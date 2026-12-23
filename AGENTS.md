@@ -40,7 +40,7 @@ Look at 1440, 1100 and 390 px, and at browser zoom 50 %, before a push.
 
 ## Delivery
 
-GitHub Pages behind Cloudflare (zone hoffer-von-ankershoffen.me; the bare domain and www redirect here). Pages stay at Cloudflare's edge for a day: **after every push, once GitHub serves the new page, purge the cache of the host**. Pictures, fonts, music and film stay in the visitor's browser for 30 days: a changed file gets a new name or a new `?v=`.
+GitHub Pages behind Cloudflare (zone hoffer-von-ankershoffen.me; the bare domain and www redirect here). Pages stay at Cloudflare's edge as long as GitHub says, ten minutes. Pictures, fonts, music and film stay in the visitor's browser for 30 days: a changed file gets a new name or a new `?v=`.
 
 ## Commits
 
